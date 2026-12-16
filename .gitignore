@@ -1,0 +1,5 @@
+# Course material that must never be committed: the part 1 report (PDF) and
+# the UI mockups (HTML). Keep them only locally.
+*.pdf
+FIR Flow*mockups*.html
+*mockup*.html
