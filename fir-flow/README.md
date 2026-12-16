@@ -90,7 +90,10 @@ A suggested order for a demo video. It takes about 5 minutes.
    or go back to Finland. Some incoming aircraft are still far away, e.g. south of Sweden.
 3. **Incoming Flights.** Click **Incoming Flights** in the top bar.
    Choose a **Pending** aircraft and click **Hold**. The status changes to **Held**.
-   On the map the aircraft flies in a circle at the border.
+   Click **Map**. A red racetrack is drawn at the aircraft's entry point: the holding
+   pattern it will fly. Zoom in to see it well (it is about 11 × 4 NM).
+   The aircraft first flies to the entry point, then flies the pattern until it is cleared.
+   An aircraft that reaches the border without any decision holds too (yellow pattern).
 4. **Grant clearance.** Click **Grant clearance**. After a moment the aircraft appears
    in the **Finnish traffic** list. It has moved from the Inbound database to the FIR database.
 5. **Audit log.** The **Audit log** under the buttons shows every decision, who made it and when.

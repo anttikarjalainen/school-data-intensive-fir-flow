@@ -17,8 +17,9 @@
  *
  *   Inbound DB (approaching traffic)
  *     - flies towards its FIR entry point and its ETA is updated;
- *     - if it reaches the boundary without clearance it flies a holding
- *       pattern there until a controller clears it.
+ *     - if it reaches the boundary without clearance it flies the holding
+ *       pattern of its entry point (lib/shared/holding.ts, the same racetrack
+ *       the map draws) until a controller clears it.
  *
  * Position updates do NOT increase `version`. The version stands for
  * controller decisions; aircraft movement must not make the Hold / Grant
@@ -29,13 +30,12 @@ import { firDb, inboundDb } from "../lib/server/db/connections";
 import { FINNISH_AIRPORTS, FIR_ENTRY_POINTS } from "../lib/shared/aviation";
 import { countryAt } from "../lib/shared/basemap";
 import { type LonLat, bearingDeg, distanceNm, isInsideFinlandFir, movePoint } from "../lib/shared/geo";
+import { HOLD, holdingPatternAt, nearestOnHold, pointOnHold } from "../lib/shared/holding";
 
 const CRUISE_ALTITUDE_FT = 36000;
 const CLIMB_RATE_FPM = 2000;
 const GLIDE_FT_PER_NM = 318; // ≈ 3° descent path
 const LANDING_DISTANCE_NM = 3;
-const HOLDING_TURN_DEG_PER_SECOND = 3; // standard rate turn
-const HOLDING_SPEED_KT = 230;
 
 const airportPosition = (icao: string | null) => FINNISH_AIRPORTS.find((a) => a.icao === icao)?.position ?? null;
 
@@ -123,22 +123,26 @@ export async function advanceInboundTraffic(seconds: number) {
   );
   for (const f of rows) {
     const entryPoint = FIR_ENTRY_POINTS.find((p) => p.name === f.entry_point)?.position;
-    if (!entryPoint) continue;
+    const hold = holdingPatternAt(f.entry_point);
+    if (!entryPoint || !hold) continue;
     const current: LonLat = [f.longitude, f.latitude];
     const remainingNm = distanceNm(current, entryPoint);
     const stepNm = (f.speed * seconds) / 3600;
+    const onPattern = nearestOnHold(hold, current);
 
     let heading: number;
     let position: LonLat;
-    if (remainingNm <= Math.max(stepNm, 4)) {
-      // At the boundary without clearance: fly a holding pattern (circle).
-      heading = (f.heading + HOLDING_TURN_DEG_PER_SECOND * seconds) % 360;
-      position = movePoint(current, heading, (HOLDING_SPEED_KT * seconds) / 3600);
+    if (onPattern.offNm < 0.5) {
+      // Already in the hold: keep flying the racetrack at holding speed.
+      ({ position, headingDeg: heading } = pointOnHold(hold, onPattern.alongNm + (HOLD.speedKt * seconds) / 3600));
+    } else if (remainingNm <= stepNm) {
+      // Reaches the entry point without clearance during this tick: enter the hold at the fix.
+      ({ position, headingDeg: heading } = pointOnHold(hold, stepNm - remainingNm));
     } else {
       heading = bearingDeg(current, entryPoint);
       position = movePoint(current, heading, stepNm);
     }
-    const minutesToEntry = (Math.max(0, distanceNm(position, entryPoint) - 4) / f.speed) * 60;
+    const minutesToEntry = (distanceNm(position, entryPoint) / f.speed) * 60;
 
     await inboundDb().query(
       `UPDATE inbound_flights

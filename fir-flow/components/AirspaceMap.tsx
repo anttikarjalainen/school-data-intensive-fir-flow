@@ -9,11 +9,15 @@
  *
  * The map opens on Finland and can be zoomed and moved (useMapView), so that
  * inbound aircraft far outside Finland can be seen too.
+ *
+ * A held aircraft gets the holding pattern of its entry point drawn: the same
+ * racetrack the worker makes it fly (lib/shared/holding.ts).
  */
 import { memo, useRef, useState } from "react";
 import { COUNTRIES } from "@/lib/shared/basemap";
 import { FINNISH_AIRPORTS, FIR_ENTRY_POINTS } from "@/lib/shared/aviation";
 import { EFIN_FIR_BOUNDARY, type LonLat, createProjection } from "@/lib/shared/geo";
+import { holdingPatternAt, isHolding } from "@/lib/shared/holding";
 import { flightLevelText } from "@/lib/shared/format";
 import type { DomesticFlight, InboundFlight } from "@/lib/shared/types";
 import { STATUS_STYLE } from "./StatusBadge";
@@ -50,6 +54,8 @@ type MapAircraft = {
   color: string;
   held: boolean;
   entryPoint: LonLat | null;
+  /** Entry point whose holding pattern is drawn: HELD aircraft, and PENDING ones already circling there. */
+  holdAt: string | null;
 };
 
 function toMapAircraft(domestic: DomesticFlight[], inbound: InboundFlight[]): MapAircraft[] {
@@ -63,6 +69,7 @@ function toMapAircraft(domestic: DomesticFlight[], inbound: InboundFlight[]): Ma
       color: STATUS_STYLE.DOMESTIC.color,
       held: false,
       entryPoint: null,
+      holdAt: null,
     })),
     ...inbound
       .filter((f) => f.status !== "CLEARED") // cleared aircraft are shown from the FIR DB
@@ -75,11 +82,40 @@ function toMapAircraft(domestic: DomesticFlight[], inbound: InboundFlight[]): Ma
         color: STATUS_STYLE[f.status].color,
         held: f.status === "HELD",
         entryPoint: FIR_ENTRY_POINTS.find((p) => p.name === f.entryPoint)?.position ?? null,
+        holdAt: showsHold(f) ? f.entryPoint : null,
       })),
   ];
 }
 
 /** Countries, FIR boundary, entry points and airports. Redrawn only when the zoom changes. */
+function showsHold(f: InboundFlight): boolean {
+  if (f.status === "HELD") return true;
+  const pattern = holdingPatternAt(f.entryPoint);
+  return pattern !== null && isHolding(pattern, [f.longitude, f.latitude]);
+}
+
+const HOLD_PATHS = new Map(
+  FIR_ENTRY_POINTS.map((p) => {
+    const pattern = holdingPatternAt(p.name);
+    return [p.name, pattern ? ringPath(pattern.samples.map((s) => s.position)) : ""];
+  }),
+);
+
+/** Holding patterns in use, one per entry point; red if any aircraft there is HELD. */
+function HoldingPatterns({ aircraft, unit }: { aircraft: MapAircraft[]; unit: number }) {
+  const byEntryPoint = new Map<string, boolean>();
+  for (const a of aircraft) if (a.holdAt) byEntryPoint.set(a.holdAt, (byEntryPoint.get(a.holdAt) ?? false) || a.held);
+  return (
+    <g fill="none" strokeWidth={1.6 * unit} strokeDasharray={`${5 * unit} ${3 * unit}`} strokeLinejoin="round">
+      {[...byEntryPoint].map(([name, held]) => (
+        <path key={name} d={HOLD_PATHS.get(name)} stroke={held ? "#FF6F61" : "#F2B33D"}>
+          <title>{`Holding pattern at ${name}`}</title>
+        </path>
+      ))}
+    </g>
+  );
+}
+
 const StaticLayers = memo(function StaticLayers({ unit }: { unit: number }) {
   // Places a marker at a map point, drawn at the same size at every zoom.
   const at = (position: LonLat) => {
@@ -185,6 +221,8 @@ export function AirspaceMap({ domestic, inbound, selectedId, onSelect }: Props) 
           })}
         </g>
 
+        <HoldingPatterns aircraft={aircraft} unit={unit} />
+
         {aircraft.map((a) => {
           const [x, y] = project(a.position);
           const selected = a.flightId === selectedId;
@@ -246,7 +284,13 @@ export function MapLegend() {
     <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-line px-[18px] py-3 text-[13px] text-dim">
       {item("#5CC8D6", "Finnish traffic")}
       {item("#F2B33D", "Pending clearance")}
-      {item("#FF6F61", "Held at boundary (holding pattern)")}
+      {item("#FF6F61", "Held at boundary")}
+      <span className="flex items-center gap-2">
+        <svg aria-hidden width="22" height="12" viewBox="0 0 22 12">
+          <rect x="1" y="1" width="20" height="10" rx="5" fill="none" stroke="#FF6F61" strokeWidth="1.4" strokeDasharray="3 2" />
+        </svg>
+        Holding pattern
+      </span>
       <span className="flex items-center gap-2">
         <svg aria-hidden width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 L12 10 L0 10 Z" fill="#F2B33D" /></svg>
         Entry point
