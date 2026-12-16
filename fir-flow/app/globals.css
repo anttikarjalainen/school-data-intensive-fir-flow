@@ -1,26 +1,86 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Colour palette and fonts from the Fir Flow UI mockups (dark ATC theme). */
+@theme {
+  --color-bg: #0b1116;
+  --color-bar: #0e161c;
+  --color-panel: #111a21;
+  --color-line: #1f2c36;
+  --color-row: #1a262f;
+  --color-selected: #16232c;
+  --color-ink: #d7e2ea;
+  --color-ink-strong: #e6eef3;
+  --color-muted: #8a9ba8;
+  --color-dim: #a9b8c3;
+  --color-accent: #5cc8d6;
+  --color-accent-ink: #06151a;
+  --color-amber: #f2b33d;
+  --color-red: #ff6f61;
+  --color-cleared-bg: #10272d;
+  --color-pending-bg: #2a2110;
+  --color-held-bg: #2e1714;
+  --font-sans: var(--font-plex), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+button:not(:disabled) {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Radar sweep on the sign-in page. */
+@keyframes sweep {
+  to {
+    transform: rotate(360deg);
   }
 }
+.radar-sweep {
+  transform-origin: 260px 260px;
+  animation: sweep 6s linear infinite;
+}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Pulsing ring around the selected aircraft on the map. */
+@keyframes ping {
+  from {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+.ping {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ping 1.6s ease-out infinite;
+}
+
+/* Aircraft glide smoothly between the 2-second position updates. */
+.aircraft {
+  transition: transform 2s linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .radar-sweep,
+  .ping {
+    animation: none;
+  }
+  .aircraft {
+    transition: none;
+  }
 }
