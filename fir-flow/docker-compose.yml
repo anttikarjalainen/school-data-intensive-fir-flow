@@ -61,7 +61,8 @@ services:
   weather-db:
     image: mongo:8
     # A replica set, as in the architecture (here with a single member).
-    command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+    # --quiet: do not log every connection (the healthcheck connects often).
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--quiet"]
     volumes: [weather-db-data:/data/db]
     healthcheck:
       # Initialises the replica set on the first run, then just reports its state.
@@ -71,7 +72,10 @@ services:
         - --quiet
         - --eval
         - "try { rs.status().ok } catch (e) { rs.initiate({ _id: 'rs0', members: [{ _id: 0, host: 'weather-db:27017' }] }).ok }"
-      interval: 3s
+      # Check every 2 s while starting, then only every 30 s.
+      start_period: 60s
+      start_interval: 2s
+      interval: 30s
       timeout: 5s
       retries: 30
 
