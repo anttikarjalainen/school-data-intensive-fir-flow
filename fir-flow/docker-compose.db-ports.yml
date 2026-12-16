@@ -1,0 +1,16 @@
+# Optional: opens the databases on your computer, for running the app with Node
+# ("Run without Docker" in README.md). The demo does not need this file.
+#
+#   docker compose -f docker-compose.yml -f docker-compose.db-ports.yml up fir-db inbound-db weather-db
+#
+# The ports match .env.example. If Windows says a port is "forbidden by its
+# access permissions", it has reserved that port: pick another left-hand port
+# here and change .env to match.
+
+services:
+  fir-db:
+    ports: ["5433:5432"]
+  inbound-db:
+    ports: ["5434:5432"]
+  weather-db:
+    ports: ["27018:27017"]

@@ -5,15 +5,23 @@
 # Then open http://localhost:3000
 #
 # Services:
-#   fir-db      PostgreSQL – aircraft inside the Finland FIR     (host port 5433)
-#   inbound-db  PostgreSQL – aircraft approaching the FIR        (host port 5434)
-#   weather-db  MongoDB    – METAR weather reports, replica set  (host port 27018)
+#   fir-db      PostgreSQL – aircraft inside the Finland FIR
+#   inbound-db  PostgreSQL – aircraft approaching the FIR
+#   weather-db  MongoDB    – METAR weather reports, replica set
 #   setup       creates the tables and loads the data snapshot, then exits
 #   app         the Next.js web app and API                      (host port 3000)
 #   worker      outbox relay + traffic simulator (background process)
 #
-# The host ports are not the default ones (5432 / 27017) so they do not clash
-# with PostgreSQL or MongoDB installed directly on your computer.
+# Only port 3000 is opened on your computer. The databases are reachable only
+# inside the Docker network, so they never clash with PostgreSQL or MongoDB
+# installed on your computer, or with ports that Windows has reserved.
+# To reach the databases from your computer, add docker-compose.db-ports.yml
+# (see the comment in that file).
+
+# A fixed project name: containers, the network and volumes are all called
+# fir-flow…, whatever the folder is called. Compose commands such as
+# "docker compose down -v" only touch things with this name.
+name: fir-flow
 
 x-app-environment: &app-environment
   FIR_DB_ADMIN_URL: postgres://postgres:postgres@fir-db:5432/fir
@@ -30,7 +38,6 @@ services:
       POSTGRES_DB: fir
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-    ports: ["5433:5432"]
     volumes: [fir-db-data:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d fir"]
@@ -44,7 +51,6 @@ services:
       POSTGRES_DB: inbound
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-    ports: ["5434:5432"]
     volumes: [inbound-db-data:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d inbound"]
@@ -56,7 +62,6 @@ services:
     image: mongo:8
     # A replica set, as in the architecture (here with a single member).
     command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
-    ports: ["27018:27017"]
     volumes: [weather-db-data:/data/db]
     healthcheck:
       # Initialises the replica set on the first run, then just reports its state.

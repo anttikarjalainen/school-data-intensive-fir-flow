@@ -31,29 +31,51 @@ You only need **Docker Desktop**. You do not need Node.js, PostgreSQL or MongoDB
 
 That's it.
 
-**Stop everything:** press `Ctrl+C` in the terminal, or run:
+### Everyday commands
+
+Run these in the `fir-flow` folder.
+
+**Stop everything.** Press `Ctrl+C` in the terminal where the app runs. Or run:
 
 ```bash
 docker compose down
 ```
 
-**Start again later** (faster, no build):
+- `Ctrl+C` stops the containers. They stay on your computer, ready to start again.
+- `docker compose down` stops the containers and removes them.
+- Both keep your data. The aircraft are where you left them.
+
+**Start again later.** This is faster, because nothing is built again:
 
 ```bash
 docker compose up
 ```
 
-**Reset the demo data** (all aircraft back to the start):
+- Use `docker compose up --build` instead if you changed the code.
+
+**Reset the demo data.** All aircraft go back to the start:
 
 ```bash
 docker compose run --rm setup npm run db:reset
 ```
+
+- This empties the three databases and loads the data snapshot again.
+- The app can keep running. The new data shows up after a few seconds.
+- `--rm` removes the helper container when it is done.
 
 **Delete all data and start from zero:**
 
 ```bash
 docker compose down -v
 ```
+
+- This removes the containers and the database volumes (`-v`), so all data is gone.
+- The next `docker compose up` creates empty databases and loads the snapshot again.
+
+**Does this touch my other Docker containers?** No. These commands only touch
+the Fir Flow project: its containers, its network and its volumes. Their names all start
+with `fir-flow`. Other containers, images and volumes on your computer stay as
+they are. You can check with `docker ps -a` and `docker volume ls`.
 
 ---
 
@@ -87,7 +109,8 @@ A suggested order for a demo video. It takes about 5 minutes.
 | Problem | Solution |
 | --- | --- |
 | `Cannot connect to the Docker daemon` | Docker Desktop is not running. Start it and try again. |
-| `port is already allocated` | Another program uses port 3000, 5433, 5434 or 27018. Stop it, or change the left-hand port in `docker-compose.yml` (for example `"3001:3000"`). |
+| `port is already allocated` | Another program uses port 3000. Stop it, or change the left-hand port in `docker-compose.yml` (for example `"3001:3000"`) and open http://localhost:3001. |
+| `bind: An attempt was made to access a socket in a way forbidden by its access permissions` | Windows has reserved that port. Change the left-hand port as above. |
 | The page says *Connection lost* | The app container stopped. Look at the logs: `docker compose logs app` |
 | Aircraft do not move | The worker stopped. Look at the logs: `docker compose logs worker` |
 | All aircraft have landed or left | This is normal after a while. Reset the demo data (see above). |
@@ -136,8 +159,13 @@ running as a replica set.
 
 7. Open http://localhost:3000.
 
-Tip: you can also start only the databases with Docker and run the app with Node:
-`docker compose up fir-db inbound-db weather-db`. The default `.env.example` values match these databases.
+Tip: you can also start only the databases with Docker and run the app with Node.
+The extra file opens the database ports 5433, 5434 and 27018 on your computer.
+The default `.env.example` values match these ports.
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.db-ports.yml up fir-db inbound-db weather-db
+```
 
 ### Useful commands
 
