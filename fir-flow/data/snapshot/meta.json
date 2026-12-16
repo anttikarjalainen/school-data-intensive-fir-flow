@@ -1,0 +1,14 @@
+{
+  "fetchedAt": "2026-12-16T07:19:49.880Z",
+  "area": {
+    "lamin": 55,
+    "lomin": 12,
+    "lamax": 71.5,
+    "lomax": 36
+  },
+  "sources": {
+    "flights": "adsb.fi open data – https://adsb.fi and OpenSky Network – https://opensky-network.org",
+    "routes": "adsbdb – https://www.adsbdb.com",
+    "weather": "NOAA Aviation Weather Center – https://aviationweather.gov"
+  }
+}

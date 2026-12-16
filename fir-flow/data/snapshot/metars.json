@@ -1,0 +1,122 @@
+[
+  {
+    "station": "EFET",
+    "name": "Enontekio Arpt, LL, FI",
+    "raw": "EFET 160650Z AUTO 20007KT 160V220 9999 -SN OVC005 M10/M11 Q0997",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFHK",
+    "name": "Helsinki/Vantaa Arpt, UU, FI",
+    "raw": "EFHK 160650Z 24006KT 7000 -FZDZ OVC002 M00/M00 Q1010 BECMG 4000 BR",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFIV",
+    "name": "Ivalo Arpt, LL, FI",
+    "raw": "EFIV 160650Z AUTO VRB02KT 5000 -SN BKN017 BKN031 OVC048 M09/M11 Q1000",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFJO",
+    "name": "Joensuu Arpt, PK, FI",
+    "raw": "EFJO 160650Z AUTO 18011KT 3500 -SN FEW004 OVC016 M04/M04 Q1007",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFJY",
+    "name": "Jyväskylä Arpt, KS, FI",
+    "raw": "EFJY 160650Z AUTO 22006KT 180V260 6000 OVC002 M00/M01 Q1006",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFKE",
+    "name": "Kemi/Tornio Arpt, LL, FI",
+    "raw": "EFKE 160650Z AUTO 14003KT 110V180 9999 OVC005 M04/M05 Q1000",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFKI",
+    "name": "Kajaani Arpt, PP, FI",
+    "raw": "EFKI 160650Z AUTO 21005KT 190V250 9999 -SHSN OVC010 M03/M04 Q1003",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFKK",
+    "name": "Kruunupyy Arpt, KP, FI",
+    "raw": "EFKK 160650Z AUTO 18008KT 9999 FEW004 M02/M02 Q1003",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFKS",
+    "name": "Kuusamo Arpt, PP, FI",
+    "raw": "EFKS 160650Z AUTO 15005KT 9000 -SN OVC006 M07/M08 Q1001",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFKT",
+    "name": "Kittilä Arpt, LL, FI",
+    "raw": "EFKT 160650Z AUTO 18004KT 9999 -SHSN OVC006 M09/M11 Q0998",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFKU",
+    "name": "Kuopio Arpt, PS, FI",
+    "raw": "EFKU 160650Z AUTO 21005KT 180V240 9000 -SN OVC005 M01/M02 Q1006 REFZRA",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFLP",
+    "name": "Lappeenranta Arpt, EK, FI",
+    "raw": "EFLP 160650Z AUTO 21006KT 170V240 3600 -FZDZ OVC001 M00/M01 Q1008",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFMA",
+    "name": "Mariehamn Arpt, AH, FI",
+    "raw": "EFMA 160650Z AUTO 21008KT 9999 OVC002 01/01 Q1009",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFOU",
+    "name": "Oulu Arpt, PP, FI",
+    "raw": "EFOU 160650Z AUTO 16006KT 9999 OVC007 M02/M03 Q1001",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFPO",
+    "name": "Pori Arpt, EK, FI",
+    "raw": "EFPO 160650Z AUTO 18009KT 6000 OVC001 01/01 Q1007",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFRO",
+    "name": "Rovaniemi Arpt, LL, FI",
+    "raw": "EFRO 160650Z AUTO 11006KT 9999 OVC005 M07/M08 Q0999",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFSA",
+    "name": "Savonlinna Arpt, ES, FI",
+    "raw": "EFSA 160650Z AUTO 19009KT 9999 OVC005 M02/M03 Q1008",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFTP",
+    "name": "Tampere/Pirkkala Arpt, PI, FI",
+    "raw": "EFTP 160650Z AUTO 18005KT 140V210 3900 -FZDZ OVC001 M00/M00 Q1007",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFTU",
+    "name": "Turku Arpt, VS, FI",
+    "raw": "EFTU 160650Z AUTO 20005KT 160V230 6000 OVC001 00/00 Q1009",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  },
+  {
+    "station": "EFVA",
+    "name": "Vaasa Arpt, PO, FI",
+    "raw": "EFVA 160650Z AUTO 14005KT 130V200 9999 OVC001 M01/M01 Q1004",
+    "observedAt": "2026-12-16T06:50:00.000Z"
+  }
+]
