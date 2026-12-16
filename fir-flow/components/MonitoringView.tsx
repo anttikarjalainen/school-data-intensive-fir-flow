@@ -11,7 +11,22 @@ import { StatusBadge, STATUS_STYLE } from "./StatusBadge";
 import { useTraffic } from "./TrafficProvider";
 import { useSelectedCallsign } from "./useSelectedFlight";
 import { airportText, finnishLocalTime, flightLevelText, PHASE_LABEL, STATUS_LABEL, utcTime } from "@/lib/shared/format";
-import type { DomesticFlight, InboundFlight } from "@/lib/shared/types";
+import type { DomesticFlight, InboundFlight, TrafficPicture } from "@/lib/shared/types";
+
+/** How long a cleared aircraft may wait for the outbox relay before we stop showing it from the Inbound DB. */
+const TRANSFER_GRACE_MS = 15_000;
+
+/**
+ * A cleared aircraft moves from the Inbound DB to the FIR DB through the outbox
+ * relay, which takes up to about a second. Until the FIR DB has it (same
+ * flight_id), keep showing the Inbound DB row, so the aircraft does not blink
+ * off the map and the selected panel does not empty. The time limit stops
+ * aircraft that have since landed or left from coming back.
+ */
+function isBeingTransferred(flight: InboundFlight, traffic: TrafficPicture): boolean {
+  if (traffic.domestic.some((d) => d.flightId === flight.flightId) || !flight.lastChangedAt) return false;
+  return new Date(traffic.generatedAt).getTime() - new Date(flight.lastChangedAt).getTime() < TRANSFER_GRACE_MS;
+}
 
 function Panel({ label, children, className = "" }: { label: string; children: React.ReactNode; className?: string }) {
   return (
@@ -100,7 +115,7 @@ export function MonitoringView() {
 
   if (!traffic) return <p className="p-6 text-muted">Loading traffic…</p>;
 
-  const approaching = traffic.inbound.filter((f) => f.status !== "CLEARED");
+  const approaching = traffic.inbound.filter((f) => f.status !== "CLEARED" || isBeingTransferred(f, traffic));
   const pendingCount = approaching.filter((f) => f.status === "PENDING").length;
   const domesticSelected = traffic.domestic.find((f) => f.callsign === selectedCallsign);
   const inboundSelected = approaching.find((f) => f.callsign === selectedCallsign);

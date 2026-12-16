@@ -47,8 +47,12 @@ export function DecisionPanel({ flight, large = false }: { flight: InboundFlight
           type="button"
           disabled={busy}
           onClick={() => decide(flight, "override")}
-          className="self-start text-[13px] text-dim underline hover:text-ink-strong"
+          className={`flex items-center justify-center gap-2 rounded-md border border-line font-medium text-ink-strong hover:border-ink-strong ${height}`}
         >
+          <svg aria-hidden width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6">
+            <path d="M4 3 1.5 5.5 4 8" />
+            <path d="M1.5 5.5H10a4 4 0 0 1 0 8H6" />
+          </svg>
           Override: return to pending
         </button>
       )}

@@ -72,7 +72,8 @@ function toMapAircraft(domestic: DomesticFlight[], inbound: InboundFlight[]): Ma
       holdAt: null,
     })),
     ...inbound
-      .filter((f) => f.status !== "CLEARED") // cleared aircraft are shown from the FIR DB
+      // A cleared aircraft is drawn from the FIR DB; the caller only passes one that is still being transferred.
+      .filter((f) => !domestic.some((d) => d.flightId === f.flightId))
       .map((f) => ({
         flightId: f.flightId,
         callsign: f.callsign,
@@ -81,7 +82,7 @@ function toMapAircraft(domestic: DomesticFlight[], inbound: InboundFlight[]): Ma
         label: flightLevelText(f.altitudeFt),
         color: STATUS_STYLE[f.status].color,
         held: f.status === "HELD",
-        entryPoint: FIR_ENTRY_POINTS.find((p) => p.name === f.entryPoint)?.position ?? null,
+        entryPoint: f.status === "CLEARED" ? null : (FIR_ENTRY_POINTS.find((p) => p.name === f.entryPoint)?.position ?? null),
         holdAt: showsHold(f) ? f.entryPoint : null,
       })),
   ];
