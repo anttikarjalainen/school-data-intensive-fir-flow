@@ -15,21 +15,42 @@ A controller can **grant clearance** to an incoming aircraft or put it **on hold
 
 ## Quick start
 
-You only need **Docker Desktop**. You do not need Node.js, PostgreSQL or MongoDB.
+You only need **Git** and **Docker Desktop**. You do not need Node.js, PostgreSQL or MongoDB.
 
 1. Install Docker Desktop and start it.
-2. Open a terminal in the `fir-flow` folder.
-3. Run this command:
+2. Open a terminal and download the project:
+
+   ```bash
+   git clone https://github.com/anttikarjalainen/school-data-intensive-fir-flow.git
+   ```
+
+3. Go to the app folder:
+
+   ```bash
+   cd school-data-intensive-fir-flow/fir-flow
+   ```
+
+4. Start everything:
 
    ```bash
    docker compose up --build
    ```
 
-4. Wait until you see `Ready` in the output. The first start takes a few minutes.
-5. Open http://localhost:3000 in your browser.
-6. Click **Sign in** and choose a user.
+5. Wait until you see `Ready` in the output. The first start takes a few minutes.
+6. Open http://localhost:3000 in your browser.
+7. Click **Sign in** and choose a user.
 
 That's it.
+
+**Get the latest version later.** In the `fir-flow` folder, run:
+
+```bash
+git pull
+```
+
+```bash
+docker compose up --build
+```
 
 ### Everyday commands
 
