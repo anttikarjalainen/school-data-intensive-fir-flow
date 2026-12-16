@@ -86,6 +86,8 @@ A suggested order for a demo video. It takes about 5 minutes.
 1. **Sign in.** Click **Sign in** and choose **J. Virtanen**.
 2. **Flight Monitoring.** The map shows Finnish traffic (cyan) and incoming aircraft (yellow).
    The aircraft move. Click an aircraft on the map or in a list to see its details.
+   Scroll to zoom and drag to move the map. The buttons on the map zoom, show all aircraft,
+   or go back to Finland. Some incoming aircraft are still far away, e.g. south of Sweden.
 3. **Incoming Flights.** Click **Incoming Flights** in the top bar.
    Choose a **Pending** aircraft and click **Hold**. The status changes to **Held**.
    On the map the aircraft flies in a circle at the border.

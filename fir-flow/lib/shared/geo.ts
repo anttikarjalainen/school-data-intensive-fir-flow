@@ -130,21 +130,33 @@ export function isInsideFinlandFir(point: LonLat): boolean {
 export const MAP_BOUNDS = { minLon: 15.5, maxLon: 33.5, minLat: 58.3, maxLat: 70.4 } as const;
 
 /**
+ * The whole area the map can show when zoomed out: the same box the country
+ * outlines are clipped to (scripts/build-basemap.ts). Inbound aircraft can be
+ * far outside MAP_BOUNDS, e.g. over the Baltic Sea south of Sweden.
+ */
+export const MAP_WORLD = { minLon: 8, maxLon: 40, minLat: 53, maxLat: 72.5 } as const;
+
+/**
  * Projects [lon, lat] to SVG coordinates. An equirectangular projection with
  * longitude scaled by cos(mid-latitude) keeps Finland's shape recognisable
  * without a map library.
+ *
+ * MAP_BOUNDS is `width` units wide; (0, 0) is the top-left corner of MAP_WORLD.
+ * `home` is the MAP_BOUNDS rectangle in these coordinates (the default view).
  */
 export function createProjection(width: number) {
   const { minLon, maxLon, minLat, maxLat } = MAP_BOUNDS;
   const midLat = toRad((minLat + maxLat) / 2);
   const scale = width / ((maxLon - minLon) * Math.cos(midLat));
-  const height = (maxLat - minLat) * scale;
+  const project = ([lon, lat]: LonLat): [number, number] => [
+    (lon - MAP_WORLD.minLon) * Math.cos(midLat) * scale,
+    (MAP_WORLD.maxLat - lat) * scale,
+  ];
+  const [homeX, homeY] = project([minLon, maxLat]);
+  const [worldWidth, worldHeight] = project([MAP_WORLD.maxLon, MAP_WORLD.minLat]);
   return {
-    width,
-    height,
-    project: ([lon, lat]: LonLat): [number, number] => [
-      (lon - minLon) * Math.cos(midLat) * scale,
-      (maxLat - lat) * scale,
-    ],
+    project,
+    home: { x: homeX, y: homeY, w: width, h: (maxLat - minLat) * scale },
+    world: { x: 0, y: 0, w: worldWidth, h: worldHeight },
   };
 }

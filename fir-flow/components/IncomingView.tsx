@@ -23,6 +23,23 @@ const FILTERS: { id: Filter; label: string }[] = [
 ];
 const COLUMNS = "grid-cols-[100px_minmax(0,1fr)_120px_100px_100px_110px]";
 
+/** Opens Flight Monitoring with this aircraft selected; the map moves to show it. */
+function ShowOnMapLink({ callsign, className = "" }: { callsign: string; className?: string }) {
+  return (
+    <Link
+      href={`/monitoring?sel=${encodeURIComponent(callsign)}`}
+      className={`flex min-h-10 items-center gap-1.5 text-sm text-accent hover:underline ${className}`}
+      aria-label={`Show ${callsign} on the map`}
+    >
+      <svg aria-hidden width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6">
+        <path d="M8 15s5-4.6 5-8.5A5 5 0 0 0 3 6.5C3 10.4 8 15 8 15Z" />
+        <circle cx="8" cy="6.5" r="1.8" />
+      </svg>
+      Map
+    </Link>
+  );
+}
+
 function Details({ flight }: { flight: InboundFlight }) {
   const field = (label: string, value: React.ReactNode, mono = false) => (
     <div>
@@ -34,7 +51,10 @@ function Details({ flight }: { flight: InboundFlight }) {
     <section aria-label="Flight details" className="flex min-w-0 flex-[1_1_420px] flex-col gap-[18px] rounded-lg border border-line bg-panel px-[22px] py-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="font-mono text-[26px] font-bold text-ink-strong">{flight.callsign}</h2>
-        <StatusBadge status={flight.status} />
+        <div className="flex items-center gap-3">
+          <ShowOnMapLink callsign={flight.callsign} className="rounded-md border border-line px-3" />
+          <StatusBadge status={flight.status} />
+        </div>
       </div>
       <p className="text-base leading-normal">
         {airportText(flight.origin)} <span className="text-muted">→</span> {airportText(flight.destination)}
@@ -54,12 +74,6 @@ function Details({ flight }: { flight: InboundFlight }) {
         {field("Ground speed", `${flight.speedKt} kt`, true)}
       </dl>
       <DecisionPanel key={flight.flightId} flight={flight} large />
-      <Link
-        href={`/monitoring?sel=${encodeURIComponent(flight.callsign)}`}
-        className="self-start text-sm text-accent"
-      >
-        Show on map →
-      </Link>
       <FlightEventLog flightId={flight.flightId} version={flight.version} />
     </section>
   );
@@ -138,17 +152,20 @@ export function IncomingView() {
         </div>
         <ClearAllHeld held={traffic.inbound.filter((f) => f.status === "HELD")} />
         <div className="overflow-x-auto">
-          <div className="min-w-[720px]">
-            <div className={`grid ${COLUMNS} gap-2 px-[18px] py-2.5 text-xs text-muted`}>
-              <span>Callsign</span><span>Route</span><span>Now over</span><span>Entry point</span><span>ETA</span><span>Status</span>
+          <div className="min-w-[816px]">
+            <div className="flex text-xs text-muted">
+              <div className={`grid flex-1 ${COLUMNS} gap-2 py-2.5 pl-[18px]`}>
+                <span>Callsign</span><span>Route</span><span>Now over</span><span>Entry point</span><span>ETA</span><span>Status</span>
+              </div>
+              <span className="w-[96px]" aria-hidden />
             </div>
             <ul>
               {rows.map((f) => (
-                <li key={f.flightId} className={`border-t border-row ${f.flightId === selected?.flightId ? "bg-selected" : ""}`}>
+                <li key={f.flightId} className={`flex border-t border-row ${f.flightId === selected?.flightId ? "bg-selected" : ""}`}>
                   <button
                     type="button"
                     onClick={() => select(f.callsign)}
-                    className={`grid min-h-[52px] w-full ${COLUMNS} items-center gap-2 px-[18px] text-left text-sm`}
+                    className={`grid min-h-[52px] flex-1 ${COLUMNS} items-center gap-2 pl-[18px] text-left text-sm`}
                   >
                     <span className="font-mono font-medium text-ink-strong">{f.callsign}</span>
                     <span className="font-mono text-dim">{f.origin.icao ?? "––––"} → {f.destination.icao ?? "––––"}</span>
@@ -157,6 +174,7 @@ export function IncomingView() {
                     <span className="font-mono">{utcTime(f.etaFirEntry)} UTC</span>
                     <span className="justify-self-start"><StatusBadge status={f.status} /></span>
                   </button>
+                  <ShowOnMapLink callsign={f.callsign} className="w-[96px] justify-center" />
                 </li>
               ))}
               {rows.length === 0 && <li className="border-t border-row px-[18px] py-4 text-sm text-muted">No aircraft with this status.</li>}
