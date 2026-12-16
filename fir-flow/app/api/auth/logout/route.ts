@@ -1,0 +1,9 @@
+/** POST /api/auth/logout – removes the session cookie. */
+import { NextResponse } from "next/server";
+import { SESSION_COOKIE } from "@/lib/server/session";
+
+export async function POST() {
+  const response = NextResponse.json({ ok: true });
+  response.cookies.delete(SESSION_COOKIE);
+  return response;
+}
