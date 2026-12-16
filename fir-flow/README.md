@@ -1,36 +1,244 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FIR Flow
 
-## Getting Started
+Air traffic management for the Finland FIR (EFIN). Course project, part 2:
+CT80A0000 Data-Intensive Systems, LUT University.
 
-First, run the development server:
+One screen shows three things:
+
+- aircraft flying in Finnish airspace (map and list),
+- aircraft that will enter Finnish airspace in the next 30 minutes,
+- airport weather (METAR) with a plain-language explanation.
+
+A controller can **grant clearance** to an incoming aircraft or put it **on hold**.
+
+---
+
+## Quick start
+
+You only need **Docker Desktop**. You do not need Node.js, PostgreSQL or MongoDB.
+
+1. Install Docker Desktop and start it.
+2. Open a terminal in the `fir-flow` folder.
+3. Run this command:
+
+   ```bash
+   docker compose up --build
+   ```
+
+4. Wait until you see `Ready` in the output. The first start takes a few minutes.
+5. Open http://localhost:3000 in your browser.
+6. Click **Sign in** and choose a user.
+
+That's it.
+
+**Stop everything:** press `Ctrl+C` in the terminal, or run:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+docker compose down
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Start again later** (faster, no build):
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+docker compose up
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Reset the demo data** (all aircraft back to the start):
 
-## Learn More
+```bash
+docker compose run --rm setup npm run db:reset
+```
 
-To learn more about Next.js, take a look at the following resources:
+**Delete all data and start from zero:**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+docker compose down -v
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Demo walkthrough
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+A suggested order for a demo video. It takes about 5 minutes.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Sign in.** Click **Sign in** and choose **J. Virtanen**.
+2. **Flight Monitoring.** The map shows Finnish traffic (cyan) and incoming aircraft (yellow).
+   The aircraft move. Click an aircraft on the map or in a list to see its details.
+3. **Incoming Flights.** Click **Incoming Flights** in the top bar.
+   Choose a **Pending** aircraft and click **Hold**. The status changes to **Held**.
+   On the map the aircraft flies in a circle at the border.
+4. **Grant clearance.** Click **Grant clearance**. After a moment the aircraft appears
+   in the **Finnish traffic** list. It has moved from the Inbound database to the FIR database.
+5. **Audit log.** The **Audit log** under the buttons shows every decision, who made it and when.
+6. **Two controllers at the same time.** Open a second browser window in private or incognito mode
+   and sign in there as **A. Korhonen**. Open the same pending aircraft in both windows.
+   Click **Hold** in one window and **Grant clearance** in the other.
+   The second click is rejected with a message like
+   *"SAS1706 was put on hold by J. Virtanen at 07:29:07 UTC."* No decision is lost.
+7. **Override.** For a held or cleared aircraft, click **Override: return to pending**.
+8. **Weather Information.** Choose an airport. You see the raw METAR, the explanation,
+   and one tile for each part of the report.
+9. **Reset** the data for the next take: `docker compose run --rm setup npm run db:reset`.
+
+---
+
+## Troubleshooting
+
+| Problem | Solution |
+| --- | --- |
+| `Cannot connect to the Docker daemon` | Docker Desktop is not running. Start it and try again. |
+| `port is already allocated` | Another program uses port 3000, 5433, 5434 or 27018. Stop it, or change the left-hand port in `docker-compose.yml` (for example `"3001:3000"`). |
+| The page says *Connection lost* | The app container stopped. Look at the logs: `docker compose logs app` |
+| Aircraft do not move | The worker stopped. Look at the logs: `docker compose logs worker` |
+| All aircraft have landed or left | This is normal after a while. Reset the demo data (see above). |
+| Something is broken | Start from zero: `docker compose down -v` and then `docker compose up --build` |
+
+---
+
+## Run without Docker
+
+Use this if you want to run the app against your own PostgreSQL and MongoDB.
+
+You need Node.js 24 or newer, PostgreSQL 15 or newer, and MongoDB 7 or newer
+running as a replica set.
+
+1. Install the packages:
+
+   ```bash
+   npm install
+   ```
+
+2. Copy the example settings:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+3. Edit `.env`. Set the addresses, users and passwords of your own databases.
+   The `*_ADMIN_URL` users must be allowed to create databases and roles.
+4. Create the tables and load the data:
+
+   ```bash
+   npm run db:setup
+   ```
+
+5. Start the web app:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Start the worker in a second terminal:
+
+   ```bash
+   npm run worker
+   ```
+
+7. Open http://localhost:3000.
+
+Tip: you can also start only the databases with Docker and run the app with Node:
+`docker compose up fir-db inbound-db weather-db`. The default `.env.example` values match these databases.
+
+### Useful commands
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the web app in development mode |
+| `npm run worker` | Starts the outbox relay and the traffic simulator |
+| `npm run db:setup` | Creates the tables and loads the data (if the databases are empty) |
+| `npm run db:reset` | Empties the databases and loads the data again |
+| `npm test` | Runs the unit tests |
+| `npm run lint` | Checks the code style |
+| `npm run snapshot:fetch` | Fetches new real flight and weather data (overwrites `data/snapshot/`) |
+
+---
+
+## Architecture
+
+The design is in the part 1 report. The numbers in brackets point to its chapters.
+
+```
+ Browser (React, Next.js pages)
+    │  HTTP only – the browser never connects to a database
+    ▼
+ Next.js API (app/api/*, lib/server/*)              Worker (worker/*)
+    │            │              │                     │           │
+    ▼            ▼              ▼                     ▼           ▼
+ FIR DB      Inbound DB     Weather DB            outbox relay  traffic simulator
+ PostgreSQL  PostgreSQL     MongoDB
+ aircraft    aircraft       METAR reports
+ inside FIR  approaching
+```
+
+| Part | Where in the code | Report |
+| --- | --- | --- |
+| Three databases, the API routes requests | `lib/server/db/connections.ts`, `app/api/` | 3.1 |
+| Data model (tables and constraints) | `db/fir/001_schema.sql`, `db/inbound/001_schema.sql` | 3.2, 4.1 |
+| Horizontal fragmentation: inside FIR vs. inbound | `scripts/lib/classify-snapshot.ts` | 3.3 |
+| Status state machine, enforced by a trigger | `db/inbound/001_schema.sql` | 4.3, table 4 |
+| Append-only audit log | `db/fir/001_schema.sql` (`flight_events`) | 4.1 |
+| Least privilege database accounts | `GRANT` statements in the SQL files | 4.2 |
+| Optimistic concurrency control (`version`) | `lib/server/services/decisions.ts` | 4.3 |
+| Transactional outbox, Inbound DB → FIR DB | `lib/server/services/decisions.ts`, `worker/outbox-relay.ts` | 4.3 |
+| Deadlock prevention and retry | `lib/server/db/transaction.ts`, `clearBatch()` | 4.3 |
+| Sign-in, sessions, role check on every request | `lib/server/session.ts`, `lib/server/api.ts`, `proxy.ts` | 4.2 |
+| METAR decoding | `lib/shared/metar.ts` | 2.2.4, 5 |
+
+### How a clearance moves between databases
+
+1. The controller clicks **Grant clearance**. The browser sends the aircraft's `version`.
+2. The API updates the aircraft in the **Inbound DB**, but only if the `version` is unchanged.
+   In the **same transaction** it writes a message to the `outbox` table.
+3. The **worker** reads the message and adds the aircraft to the **FIR DB**,
+   together with an audit event. Then it marks the message as delivered.
+4. If the worker delivers a message twice, nothing changes the second time
+   (`ON CONFLICT DO NOTHING`). No distributed transaction is needed.
+
+### Folders
+
+| Folder | Contents |
+| --- | --- |
+| `app/` | Pages (`login`, `monitoring`, `incoming`, `weather`) and API routes (`api/`) |
+| `components/` | React components of the user interface |
+| `lib/server/` | Server-only code: database connections, services, sessions |
+| `lib/shared/` | Code used by both the browser and the server: geography, METAR, types |
+| `worker/` | Background process: outbox relay and traffic simulator |
+| `db/` | SQL files that create the PostgreSQL tables |
+| `scripts/` | Database setup, data loading and data fetching |
+| `data/snapshot/` | The saved real flight and weather data |
+| `data/geo/` | Country outlines for the map (Natural Earth) |
+
+---
+
+## Data snapshot
+
+The app does not fetch live data while it runs. Real data was fetched **once**
+and saved in `data/snapshot/`. When the database is set up, the data is loaded
+and the times are shifted so that the snapshot moment is "now".
+
+- **Fetched:** 16 December 2026 at 07:19 UTC (see `data/snapshot/meta.json`).
+  The date is also shown in the top bar of the app.
+- **Aircraft positions:** [adsb.fi](https://adsb.fi) open data and [OpenSky Network](https://opensky-network.org)
+- **Routes (origin and destination):** [adsbdb](https://www.adsbdb.com)
+- **Weather (METAR):** [NOAA Aviation Weather Center](https://aviationweather.gov)
+- **Map outlines:** [Natural Earth](https://www.naturalearthdata.com) (public domain)
+
+The snapshot was taken on a winter morning, so there is not much traffic.
+To get a new snapshot (for example on a weekday afternoon), run
+`npm run snapshot:fetch` and then reset the demo data.
+
+The aircraft move with a simple simulation (dead reckoning). The FIR boundary and the
+entry points (LAKUT, VEKIN, …) are simplified positions for the demo, not official data.
+
+---
+
+## Differences from part 1
+
+| Part 1 plan | This implementation | Why |
+| --- | --- | --- |
+| React (Vite) frontend + Node.js / Express API | Next.js: pages + route handlers in one app | One app is simpler to run. The browser still only talks to the API, never to a database. |
+| Microsoft Entra ID sign-in with MFA | Demo sign-in: choose a user from a list | No Entra tenant is needed for the demo. Session cookie, role check and login audit work as designed. |
+| `Flight_Event.flight_id` is a foreign key to `Flight` | No foreign key | A hold is recorded for an aircraft that is still in the Inbound DB, so the flight is not in the FIR DB yet. |
+| Streaming replication (PostgreSQL) and a 3-node MongoDB replica set | One node per database. MongoDB runs as a one-member replica set. | Easier to run on one computer. Replication can be added later without code changes. |
+| Live data from external providers | One saved snapshot of real data | The demo is repeatable and does not depend on free APIs being available. |
+| Sessions expire after inactivity | 30 minutes of inactivity, at most 12 hours | Values chosen for the demo. |

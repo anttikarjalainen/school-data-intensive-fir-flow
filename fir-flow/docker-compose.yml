@@ -1,0 +1,108 @@
+# Fir Flow – the whole system with one command:
+#
+#   docker compose up --build
+#
+# Then open http://localhost:3000
+#
+# Services:
+#   fir-db      PostgreSQL – aircraft inside the Finland FIR     (host port 5433)
+#   inbound-db  PostgreSQL – aircraft approaching the FIR        (host port 5434)
+#   weather-db  MongoDB    – METAR weather reports, replica set  (host port 27018)
+#   setup       creates the tables and loads the data snapshot, then exits
+#   app         the Next.js web app and API                      (host port 3000)
+#   worker      outbox relay + traffic simulator (background process)
+#
+# The host ports are not the default ones (5432 / 27017) so they do not clash
+# with PostgreSQL or MongoDB installed directly on your computer.
+
+x-app-environment: &app-environment
+  FIR_DB_ADMIN_URL: postgres://postgres:postgres@fir-db:5432/fir
+  INBOUND_DB_ADMIN_URL: postgres://postgres:postgres@inbound-db:5432/inbound
+  FIRFLOW_API_PASSWORD: firflow_api
+  FIRFLOW_WORKER_PASSWORD: firflow_worker
+  WEATHER_DB_URL: mongodb://weather-db:27017/weather?replicaSet=rs0&directConnection=true
+  SESSION_SECRET: fir-flow-demo-secret-change-me-in-production
+
+services:
+  fir-db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: fir
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports: ["5433:5432"]
+    volumes: [fir-db-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d fir"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  inbound-db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: inbound
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports: ["5434:5432"]
+    volumes: [inbound-db-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d inbound"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  weather-db:
+    image: mongo:8
+    # A replica set, as in the architecture (here with a single member).
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+    ports: ["27018:27017"]
+    volumes: [weather-db-data:/data/db]
+    healthcheck:
+      # Initialises the replica set on the first run, then just reports its state.
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "try { rs.status().ok } catch (e) { rs.initiate({ _id: 'rs0', members: [{ _id: 0, host: 'weather-db:27017' }] }).ok }"
+      interval: 3s
+      timeout: 5s
+      retries: 30
+
+  setup:
+    build: .
+    command: ["npm", "run", "db:setup"]
+    environment: *app-environment
+    depends_on:
+      fir-db: { condition: service_healthy }
+      inbound-db: { condition: service_healthy }
+      weather-db: { condition: service_healthy }
+
+  app:
+    build: .
+    command: ["npm", "start"]
+    ports: ["3000:3000"]
+    environment:
+      <<: *app-environment
+      FIR_DB_URL: postgres://firflow_api:firflow_api@fir-db:5432/fir
+      INBOUND_DB_URL: postgres://firflow_api:firflow_api@inbound-db:5432/inbound
+    depends_on:
+      setup: { condition: service_completed_successfully }
+    restart: unless-stopped
+
+  worker:
+    build: .
+    command: ["npm", "run", "worker"]
+    environment:
+      <<: *app-environment
+      FIR_DB_URL: postgres://firflow_worker:firflow_worker@fir-db:5432/fir
+      INBOUND_DB_URL: postgres://firflow_worker:firflow_worker@inbound-db:5432/inbound
+    depends_on:
+      setup: { condition: service_completed_successfully }
+    restart: unless-stopped
+
+volumes:
+  fir-db-data:
+  inbound-db-data:
+  weather-db-data:
