@@ -1,21 +1,234 @@
 [
   {
-    "icao24": "4ca7b3",
-    "callsign": "RYR14ZJ",
+    "icao24": "4ab292",
+    "callsign": "APF752H",
     "source": "adsb.fi",
-    "longitude": 17.975189,
-    "latitude": 59.693573,
-    "baroAltitudeM": 365.7599882956804,
-    "velocityMs": 62.24779354721881,
-    "trueTrackDeg": 190.47,
-    "verticalRateMs": -3.5763198855577634,
+    "longitude": 17.892713,
+    "latitude": 60.281089,
+    "baroAltitudeM": 5852.159812730886,
+    "velocityMs": 108.54780527655512,
+    "trueTrackDeg": 5,
+    "verticalRateMs": 2.021839935301122,
     "route": {
       "origin": {
-        "icao": "LIME",
-        "name": "Milan Bergamo Airport",
-        "municipality": "Milan",
-        "latitude": 45.6739,
-        "longitude": 9.70417
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESNL",
+        "name": "Lycksele Airport",
+        "municipality": "Lycksele",
+        "latitude": 64.5483,
+        "longitude": 18.7162
+      }
+    }
+  },
+  {
+    "icao24": "463fc8",
+    "callsign": "FSF501B",
+    "source": "adsb.fi",
+    "longitude": 18.389648,
+    "latitude": 59.770111,
+    "baroAltitudeM": 5768.3398154131255,
+    "velocityMs": 104.99813771063933,
+    "trueTrackDeg": 28.7,
+    "verticalRateMs": 5.852159812730886,
+    "route": null
+  },
+  {
+    "icao24": "4ac9ed",
+    "callsign": "SAS62Y",
+    "source": "adsb.fi",
+    "longitude": 18.923401,
+    "latitude": 64.066214,
+    "baroAltitudeM": 11582.399629363212,
+    "velocityMs": 227.23016867608717,
+    "trueTrackDeg": 8.33,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESNQ",
+        "name": "Kiruna Airport",
+        "municipality": "Kiruna",
+        "latitude": 67.822,
+        "longitude": 20.3368
+      }
+    }
+  },
+  {
+    "icao24": "4aca88",
+    "callsign": "NSZ5B",
+    "source": "adsb.fi",
+    "longitude": 19.237166,
+    "latitude": 62.224328,
+    "baroAltitudeM": 9448.79969763841,
+    "velocityMs": 231.0370585293882,
+    "trueTrackDeg": 18.03,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESNU",
+        "name": "Umeå Airport",
+        "municipality": "Umeå",
+        "latitude": 63.7918,
+        "longitude": 20.2828
+      }
+    }
+  },
+  {
+    "icao24": "461e1c",
+    "callsign": "FIN662",
+    "source": "adsb.fi",
+    "longitude": 19.57283,
+    "latitude": 64.847733,
+    "baroAltitudeM": 11887.199619609612,
+    "velocityMs": 233.30061465837795,
+    "trueTrackDeg": 41.25,
+    "verticalRateMs": -0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "EBBR",
+        "name": "Brussels Airport",
+        "municipality": "Brussels",
+        "latitude": 50.9014,
+        "longitude": 4.48444
+      },
+      "destination": {
+        "icao": "EFKT",
+        "name": "Kittilä Airport",
+        "municipality": "Kittilä",
+        "latitude": 67.701,
+        "longitude": 24.8468
+      }
+    }
+  },
+  {
+    "icao24": "4aca90",
+    "callsign": "NSZ4031",
+    "source": "adsb.fi",
+    "longitude": 19.584926,
+    "latitude": 62.92452,
+    "baroAltitudeM": 9448.79969763841,
+    "velocityMs": 242.09761688695187,
+    "trueTrackDeg": 25.15,
+    "verticalRateMs": 0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESPA",
+        "name": "Luleå Airport",
+        "municipality": "Luleå",
+        "latitude": 65.5438,
+        "longitude": 22.122
+      }
+    }
+  },
+  {
+    "icao24": "4ac9f5",
+    "callsign": "SAS026",
+    "source": "adsb.fi",
+    "longitude": 19.720987,
+    "latitude": 62.903292,
+    "baroAltitudeM": 6050.279806391046,
+    "velocityMs": 181.084490319182,
+    "trueTrackDeg": 18.38,
+    "verticalRateMs": -11.37919963586561,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESNU",
+        "name": "Umeå Airport",
+        "municipality": "Umeå",
+        "latitude": 63.7918,
+        "longitude": 20.2828
+      }
+    }
+  },
+  {
+    "icao24": "47ba1d",
+    "callsign": "SAS004",
+    "source": "adsb.fi",
+    "longitude": 19.828015,
+    "latitude": 63.235396,
+    "baroAltitudeM": 11887.199619609612,
+    "velocityMs": 229.85383600741625,
+    "trueTrackDeg": 26.16,
+    "verticalRateMs": 0,
+    "route": null
+  },
+  {
+    "icao24": "406670",
+    "callsign": "EZY98AQ",
+    "source": "adsb.fi",
+    "longitude": 20.013574,
+    "latitude": 65.167465,
+    "baroAltitudeM": 11277.599639116812,
+    "velocityMs": 244.9785065056661,
+    "trueTrackDeg": 56.91,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EGBB",
+        "name": "Birmingham International Airport",
+        "municipality": "Birmingham",
+        "latitude": 52.4539,
+        "longitude": -1.74803
+      },
+      "destination": {
+        "icao": "EFRO",
+        "name": "Rovaniemi Airport",
+        "municipality": "Rovaniemi",
+        "latitude": 66.5648,
+        "longitude": 25.8304
+      }
+    }
+  },
+  {
+    "icao24": "4ab5d2",
+    "callsign": "SAS4231",
+    "source": "adsb.fi",
+    "longitude": 20.191166,
+    "latitude": 59.973267,
+    "baroAltitudeM": 4876.7998439424055,
+    "velocityMs": 114.46391788641476,
+    "trueTrackDeg": 266.13,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EFTU",
+        "name": "Turku Airport",
+        "municipality": "Turku",
+        "latitude": 60.5141,
+        "longitude": 22.2628
       },
       "destination": {
         "icao": "ESSA",
@@ -27,15 +240,120 @@
     }
   },
   {
-    "icao24": "461f48",
-    "callsign": "FIN16R",
+    "icao24": "461f6e",
+    "callsign": "FIN2JA",
     "source": "adsb.fi",
-    "longitude": 21.170275,
-    "latitude": 59.602227,
-    "baroAltitudeM": 11765.279623511053,
-    "velocityMs": 208.60727506939858,
-    "trueTrackDeg": 250.4,
-    "verticalRateMs": 4.226559864750084,
+    "longitude": 20.193558,
+    "latitude": 59.97767,
+    "baroAltitudeM": 11879.579619853452,
+    "velocityMs": 251.82061935011248,
+    "trueTrackDeg": 75.08,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESGG",
+        "name": "Gothenburg-Landvetter Airport",
+        "municipality": "Gothenburg",
+        "latitude": 57.6628,
+        "longitude": 12.2798
+      },
+      "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "151e5f",
+    "callsign": "NWS281",
+    "source": "adsb.fi",
+    "longitude": 20.829803,
+    "latitude": 58.521097,
+    "baroAltitudeM": 9753.599687884811,
+    "velocityMs": 224.1949456849418,
+    "trueTrackDeg": 198.19,
+    "verticalRateMs": 0,
+    "route": null
+  },
+  {
+    "icao24": "151fff",
+    "callsign": "AFL1001",
+    "source": "adsb.fi",
+    "longitude": 20.927537,
+    "latitude": 58.676514,
+    "baroAltitudeM": 10675.61965838017,
+    "velocityMs": 218.3302775325592,
+    "trueTrackDeg": 18.26,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "UMKK",
+        "name": "Khrabrovo Airport",
+        "municipality": "Kaliningrad",
+        "latitude": 54.89,
+        "longitude": 20.5926
+      },
+      "destination": {
+        "icao": "UUEE",
+        "name": "Sheremetyevo International Airport",
+        "municipality": "Moscow",
+        "latitude": 55.9726,
+        "longitude": 37.4146
+      }
+    }
+  },
+  {
+    "icao24": "151f0c",
+    "callsign": "SDM6309",
+    "source": "adsb.fi",
+    "longitude": 20.939484,
+    "latitude": 58.696134,
+    "baroAltitudeM": 10363.19966837761,
+    "velocityMs": 224.8122791746663,
+    "trueTrackDeg": 198.27,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "UUEE",
+        "name": "Sheremetyevo International Airport",
+        "municipality": "Moscow",
+        "latitude": 55.9726,
+        "longitude": 37.4146
+      },
+      "destination": {
+        "icao": "UMKK",
+        "name": "Khrabrovo Airport",
+        "municipality": "Kaliningrad",
+        "latitude": 54.89,
+        "longitude": 20.5926
+      }
+    }
+  },
+  {
+    "icao24": "4607f9",
+    "callsign": "OHDAN",
+    "source": "adsb.fi",
+    "longitude": 21.841838,
+    "latitude": 61.210979,
+    "baroAltitudeM": 1584.9599492812815,
+    "velocityMs": 55.66290299015765,
+    "trueTrackDeg": 296.33,
+    "verticalRateMs": -0.32511998959616034,
+    "route": null
+  },
+  {
+    "icao24": "461e21",
+    "callsign": "FIN9KC",
+    "source": "adsb.fi",
+    "longitude": 22.096518,
+    "latitude": 58.700592,
+    "baroAltitudeM": 11582.399629363212,
+    "velocityMs": 205.57205207825322,
+    "trueTrackDeg": 223.88,
+    "verticalRateMs": 0.32511998959616034,
     "route": {
       "origin": {
         "icao": "EFHK",
@@ -45,31 +363,124 @@
         "longitude": 24.9633
       },
       "destination": {
+        "icao": "LKPR",
+        "name": "Václav Havel Airport Prague",
+        "municipality": "Prague",
+        "latitude": 50.1008,
+        "longitude": 14.26
+      }
+    }
+  },
+  {
+    "icao24": "4aca89",
+    "callsign": "NSZ2986",
+    "source": "adsb.fi",
+    "longitude": 22.254364,
+    "latitude": 58.74236,
+    "baroAltitudeM": 10485.119664476171,
+    "velocityMs": 210.6650533684802,
+    "trueTrackDeg": 226.29,
+    "verticalRateMs": 4.5516798543462444,
+    "route": {
+      "origin": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      },
+      "destination": {
+        "icao": "GMMX",
+        "name": "Menara Airport",
+        "municipality": "Marrakech",
+        "latitude": 31.6069,
+        "longitude": -8.0363
+      }
+    }
+  },
+  {
+    "icao24": "461f53",
+    "callsign": "FIN20",
+    "source": "adsb.fi",
+    "longitude": 22.386409,
+    "latitude": 60.892236,
+    "baroAltitudeM": 6187.439802001926,
+    "velocityMs": 235.87283753222997,
+    "trueTrackDeg": 108.83,
+    "verticalRateMs": -11.05407964626945,
+    "route": {
+      "origin": {
+        "icao": "KDFW",
+        "name": "Dallas Fort Worth International Airport",
+        "municipality": "Dallas-Fort Worth",
+        "latitude": 32.8968,
+        "longitude": -97.038
+      },
+      "destination": {
+        "icao": "EFHF",
+        "name": "Helsinki Malmi Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.2546,
+        "longitude": 25.0428
+      }
+    }
+  },
+  {
+    "icao24": "46788b",
+    "callsign": "W31",
+    "source": "adsb.fi",
+    "longitude": 23.988444,
+    "latitude": 63.051453,
+    "baroAltitudeM": 10972.799648870412,
+    "velocityMs": 202.58827354458487,
+    "trueTrackDeg": 10.68,
+    "verticalRateMs": 0.6502399791923207,
+    "route": null
+  },
+  {
+    "icao24": "4ab5d5",
+    "callsign": "SAS702",
+    "source": "adsb.fi",
+    "longitude": 24.192581,
+    "latitude": 60.45646,
+    "baroAltitudeM": 4030.9798710086443,
+    "velocityMs": 125.7302540738866,
+    "trueTrackDeg": 82,
+    "verticalRateMs": -9.75359968788481,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "461e1a",
+    "callsign": "FIN2AT",
+    "source": "adsb.fi",
+    "longitude": 24.199661,
+    "latitude": 60.385254,
+    "baroAltitudeM": 2186.939930017922,
+    "velocityMs": 164.6222639265291,
+    "trueTrackDeg": 77.18,
+    "verticalRateMs": -4.5516798543462444,
+    "route": {
+      "origin": {
         "icao": "EGLL",
         "name": "London Heathrow Airport",
         "municipality": "London",
         "latitude": 51.4706,
         "longitude": -0.46194
-      }
-    }
-  },
-  {
-    "icao24": "461fa9",
-    "callsign": "FIN4KB",
-    "source": "adsb.fi",
-    "longitude": 21.627723,
-    "latitude": 60.1474,
-    "baroAltitudeM": 8732.519720559369,
-    "velocityMs": 242.50917254676816,
-    "trueTrackDeg": 74.37,
-    "verticalRateMs": -12.679679594250253,
-    "route": {
-      "origin": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
       },
       "destination": {
         "icao": "EFHK",
@@ -81,15 +492,42 @@
     }
   },
   {
-    "icao24": "4601fa",
-    "callsign": "FIN311",
+    "icao24": "4cae72",
+    "callsign": "MGL137",
     "source": "adsb.fi",
-    "longitude": 21.729478,
-    "latitude": 63.10235,
-    "baroAltitudeM": 609.5999804928007,
-    "velocityMs": 95.68669090729503,
-    "trueTrackDeg": 342.15,
-    "verticalRateMs": 2.6009599167692827,
+    "longitude": 24.23276,
+    "latitude": 59.728815,
+    "baroAltitudeM": 11574.779629607052,
+    "velocityMs": 226.3556128989775,
+    "trueTrackDeg": 227.11,
+    "verticalRateMs": -0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "ZMCK",
+        "name": "Ulaanbaatar Chinggis Khaan International Airport",
+        "municipality": "Ulaanbaatar (Sergelen)",
+        "latitude": 47.64692,
+        "longitude": 106.81983
+      },
+      "destination": {
+        "icao": "EDDF",
+        "name": "Frankfurt am Main Airport",
+        "municipality": "Frankfurt am Main",
+        "latitude": 50.03333,
+        "longitude": 8.57056
+      }
+    }
+  },
+  {
+    "icao24": "461fa4",
+    "callsign": "FIN7AA",
+    "source": "adsb.fi",
+    "longitude": 24.812215,
+    "latitude": 61.828308,
+    "baroAltitudeM": 10081.25967739969,
+    "velocityMs": 198.67849477632979,
+    "trueTrackDeg": 1.63,
+    "verticalRateMs": 4.5516798543462444,
     "route": {
       "origin": {
         "icao": "EFHK",
@@ -99,65 +537,11 @@
         "longitude": 24.9633
       },
       "destination": {
-        "icao": "EFVA",
-        "name": "Vaasa Airport",
-        "municipality": "Vaasa",
-        "latitude": 63.0507,
-        "longitude": 21.7622
-      }
-    }
-  },
-  {
-    "icao24": "7824c8",
-    "callsign": "CKK215",
-    "source": "adsb.fi",
-    "longitude": 24.452982,
-    "latitude": 58.701904,
-    "baroAltitudeM": 10363.19966837761,
-    "velocityMs": 214.00894310448783,
-    "trueTrackDeg": 246.8,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "ZSPD",
-        "name": "Shanghai Pudong International Airport",
-        "municipality": "Shanghai (Pudong)",
-        "latitude": 31.1434,
-        "longitude": 121.805
-      },
-      "destination": {
-        "icao": "LFPG",
-        "name": "Charles de Gaulle International Airport",
-        "municipality": "Paris",
-        "latitude": 49.0128,
-        "longitude": 2.55
-      }
-    }
-  },
-  {
-    "icao24": "4601f4",
-    "callsign": "FIN3EJ",
-    "source": "adsb.fi",
-    "longitude": 24.54914,
-    "latitude": 60.298004,
-    "baroAltitudeM": 2034.5399348947221,
-    "velocityMs": 87.81568891330785,
-    "trueTrackDeg": 259.88,
-    "verticalRateMs": 7.477759760711687,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
+        "icao": "EFRO",
+        "name": "Rovaniemi Airport",
+        "municipality": "Rovaniemi",
+        "latitude": 66.5648,
+        "longitude": 25.8304
       }
     }
   },
@@ -165,12 +549,12 @@
     "icao24": "4601f6",
     "callsign": "FIN8CM",
     "source": "adsb.fi",
-    "longitude": 24.842456,
-    "latitude": 60.673279,
-    "baroAltitudeM": 4084.3198693017644,
-    "velocityMs": 93.68035706569046,
-    "trueTrackDeg": 1.89,
-    "verticalRateMs": 5.2019198335385655,
+    "longitude": 24.893761,
+    "latitude": 64.865236,
+    "baroAltitudeM": 2346.9599248972822,
+    "velocityMs": 127.06780996828964,
+    "trueTrackDeg": 0,
+    "verticalRateMs": -11.05407964626945,
     "route": {
       "origin": {
         "icao": "EFHK",
@@ -189,702 +573,15 @@
     }
   },
   {
-    "icao24": "4400be",
-    "callsign": "TAY7LL",
+    "icao24": "4601f7",
+    "callsign": "FIN58G",
     "source": "adsb.fi",
-    "longitude": 24.883301,
-    "latitude": 59.413193,
-    "baroAltitudeM": 121.91999609856012,
-    "velocityMs": 62.24779354721881,
-    "trueTrackDeg": 270,
-    "verticalRateMs": -3.5763198855577634,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "EETN",
-        "name": "Lennart Meri Tallinn Airport",
-        "municipality": "Tallinn",
-        "latitude": 59.4133,
-        "longitude": 24.8328
-      }
-    }
-  },
-  {
-    "icao24": "7810b8",
-    "callsign": "CCA865",
-    "source": "adsb.fi",
-    "longitude": 25.251817,
-    "latitude": 58.879696,
-    "baroAltitudeM": 11574.779629607052,
-    "velocityMs": 225.3267237494367,
-    "trueTrackDeg": 247.5,
+    "longitude": 25.068041,
+    "latitude": 59.570838,
+    "baroAltitudeM": 6408.419794930566,
+    "velocityMs": 115.23558474857036,
+    "trueTrackDeg": 12,
     "verticalRateMs": 0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "LEMD",
-        "name": "Adolfo Suárez Madrid–Barajas Airport",
-        "municipality": "Madrid",
-        "latitude": 40.47193,
-        "longitude": -3.56264
-      },
-      "destination": {
-        "icao": "MUHA",
-        "name": "José Martí International Airport",
-        "municipality": "Havana",
-        "latitude": 22.9892,
-        "longitude": -82.4091
-      }
-    }
-  },
-  {
-    "icao24": "461e1f",
-    "callsign": "FIN434",
-    "source": "adsb.fi",
-    "longitude": 25.482678,
-    "latitude": 64.806519,
-    "baroAltitudeM": 2065.0199339193623,
-    "velocityMs": 139.67170205016453,
-    "trueTrackDeg": 183.38,
-    "verticalRateMs": 18.53183940698114,
-    "route": {
-      "origin": {
-        "icao": "EFOU",
-        "name": "Oulu Airport",
-        "municipality": "Oulu / Oulunsalo",
-        "latitude": 64.9301,
-        "longitude": 25.3546
-      },
-      "destination": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      }
-    }
-  },
-  {
-    "icao24": "782189",
-    "callsign": "CKK203",
-    "source": "adsb.fi",
-    "longitude": 25.705787,
-    "latitude": 58.974561,
-    "baroAltitudeM": 10363.19966837761,
-    "velocityMs": 215.03783225402861,
-    "trueTrackDeg": 247.85,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "ZSPD",
-        "name": "Shanghai Pudong International Airport",
-        "municipality": "Shanghai (Pudong)",
-        "latitude": 31.1434,
-        "longitude": 121.805
-      },
-      "destination": {
-        "icao": "LFPG",
-        "name": "Charles de Gaulle International Airport",
-        "municipality": "Paris",
-        "latitude": 49.0128,
-        "longitude": 2.55
-      }
-    }
-  },
-  {
-    "icao24": "4601f2",
-    "callsign": "FIN5ET",
-    "source": "adsb.fi",
-    "longitude": 25.803935,
-    "latitude": 61.275593,
-    "baroAltitudeM": 4876.7998439424055,
-    "velocityMs": 145.94792586236343,
-    "trueTrackDeg": 210.27,
-    "verticalRateMs": 0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "EFKU",
-        "name": "Kuopio Airport",
-        "municipality": "Kuopio / Siilinjärvi",
-        "latitude": 63.0071,
-        "longitude": 27.7978
-      },
-      "destination": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      }
-    }
-  },
-  {
-    "icao24": "47a310",
-    "callsign": "WIF8C",
-    "source": "adsb.fi",
-    "longitude": 14.660993,
-    "latitude": 67.596736,
-    "baroAltitudeM": 3809.999878080004,
-    "velocityMs": 112.50902850228722,
-    "trueTrackDeg": 7.09,
-    "verticalRateMs": null,
-    "route": {
-      "origin": {
-        "icao": "ENBO",
-        "name": "Bodø Airport",
-        "municipality": "Bodø",
-        "latitude": 67.2692,
-        "longitude": 14.3653
-      },
-      "destination": {
-        "icao": "ENSK",
-        "name": "Stokmarknes Airport, Skagen",
-        "municipality": "Hadsel",
-        "latitude": 68.57883,
-        "longitude": 15.03342
-      }
-    }
-  },
-  {
-    "icao24": "3c56eb",
-    "callsign": "EWG24A",
-    "source": "adsb.fi",
-    "longitude": 17.160514,
-    "latitude": 68.768051,
-    "baroAltitudeM": 9654.53969105473,
-    "velocityMs": 229.44228034759993,
-    "trueTrackDeg": 25.07,
-    "verticalRateMs": -13.655039563038734,
-    "route": {
-      "origin": {
-        "icao": "EDDH",
-        "name": "Hamburg Helmut Schmidt Airport",
-        "municipality": "Hamburg",
-        "latitude": 53.6304,
-        "longitude": 9.98823
-      },
-      "destination": {
-        "icao": "ENTC",
-        "name": "Tromsø Airport, Langnes",
-        "municipality": "Tromsø",
-        "latitude": 69.6833,
-        "longitude": 18.9189
-      }
-    }
-  },
-  {
-    "icao24": "461e17",
-    "callsign": "FIN935",
-    "source": "adsb.fi",
-    "longitude": 22.087212,
-    "latitude": 66.046783,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 221.26261160875052,
-    "trueTrackDeg": 346.97,
-    "verticalRateMs": -0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "ENTC",
-        "name": "Tromsø Airport, Langnes",
-        "municipality": "Tromsø",
-        "latitude": 69.6833,
-        "longitude": 18.9189
-      }
-    }
-  },
-  {
-    "icao24": "45aa59",
-    "callsign": "DNU61L",
-    "source": "adsb.fi",
-    "longitude": 10.842085,
-    "latitude": 60.902664,
-    "baroAltitudeM": 4358.6398605235245,
-    "velocityMs": 129.53714392718757,
-    "trueTrackDeg": 165.74,
-    "verticalRateMs": -4.876799843942405,
-    "route": {
-      "origin": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      },
-      "destination": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      }
-    }
-  },
-  {
-    "icao24": "4ac9f4",
-    "callsign": "SAS821",
-    "source": "adsb.fi",
-    "longitude": 10.845684,
-    "latitude": 59.713254,
-    "baroAltitudeM": 6797.039782494727,
-    "velocityMs": 171.87593243079178,
-    "trueTrackDeg": 196.7,
-    "verticalRateMs": 14.305279542231053,
-    "route": {
-      "origin": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      },
-      "destination": {
-        "icao": "EHAM",
-        "name": "Amsterdam Airport Schiphol",
-        "municipality": "Amsterdam",
-        "latitude": 52.3086,
-        "longitude": 4.76389
-      }
-    }
-  },
-  {
-    "icao24": "47a7a8",
-    "callsign": "NOZ524",
-    "source": "adsb.fi",
-    "longitude": 10.921547,
-    "latitude": 60.048477,
-    "baroAltitudeM": 3421.3798905158437,
-    "velocityMs": 142.60403612635582,
-    "trueTrackDeg": 279.97,
-    "verticalRateMs": 5.527039823134725,
-    "route": {
-      "origin": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      },
-      "destination": {
-        "icao": "ENZV",
-        "name": "Stavanger Airport, Sola",
-        "municipality": "Stavanger",
-        "latitude": 58.8767,
-        "longitude": 5.63778
-      }
-    }
-  },
-  {
-    "icao24": "47808e",
-    "callsign": "WIF4X",
-    "source": "adsb.fi",
-    "longitude": 11.032262,
-    "latitude": 60.161591,
-    "baroAltitudeM": 1539.2399507443215,
-    "velocityMs": 61.37323777010913,
-    "trueTrackDeg": 304.76,
-    "verticalRateMs": null,
-    "route": {
-      "origin": {
-        "icao": "ENSD",
-        "name": "Sandane Airport, Anda",
-        "municipality": "Sandane",
-        "latitude": 61.83,
-        "longitude": 6.10583
-      },
-      "destination": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      }
-    }
-  },
-  {
-    "icao24": "47878c",
-    "callsign": "NOZ1BG",
-    "source": "adsb.fi",
-    "longitude": 11.12612,
-    "latitude": 60.275528,
-    "baroAltitudeM": 685.7999780544008,
-    "velocityMs": 63.688238356575944,
-    "trueTrackDeg": 195.95,
-    "verticalRateMs": -3.5763198855577634,
-    "route": {
-      "origin": {
-        "icao": "ENBO",
-        "name": "Bodø Airport",
-        "municipality": "Bodø",
-        "latitude": 67.2692,
-        "longitude": 14.3653
-      },
-      "destination": {
-        "icao": "ENBO",
-        "name": "Bodø Airport",
-        "municipality": "Bodø",
-        "latitude": 67.2692,
-        "longitude": 14.3653
-      }
-    }
-  },
-  {
-    "icao24": "4ab821",
-    "callsign": "NOZ5DP",
-    "source": "adsb.fi",
-    "longitude": 11.179062,
-    "latitude": 60.528717,
-    "baroAltitudeM": 2202.179929530242,
-    "velocityMs": 132.00647788608552,
-    "trueTrackDeg": 149.04,
-    "verticalRateMs": -5.527039823134725,
-    "route": {
-      "origin": {
-        "icao": "ENVA",
-        "name": "Trondheim Airport, Værnes",
-        "municipality": "Trondheim",
-        "latitude": 63.4578,
-        "longitude": 10.924
-      },
-      "destination": {
-        "icao": "ENVA",
-        "name": "Trondheim Airport, Værnes",
-        "municipality": "Trondheim",
-        "latitude": 63.4578,
-        "longitude": 10.924
-      }
-    }
-  },
-  {
-    "icao24": "4780c8",
-    "callsign": "SAS37P",
-    "source": "adsb.fi",
-    "longitude": 11.192606,
-    "latitude": 60.405716,
-    "baroAltitudeM": 1318.2599578156814,
-    "velocityMs": 99.33924738816489,
-    "trueTrackDeg": 173.76,
-    "verticalRateMs": -0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "ENBR",
-        "name": "Bergen Airport, Flesland",
-        "municipality": "Bergen",
-        "latitude": 60.2934,
-        "longitude": 5.21814
-      },
-      "destination": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      }
-    }
-  },
-  {
-    "icao24": "4cafce",
-    "callsign": "SAS56T",
-    "source": "adsb.fi",
-    "longitude": 11.340179,
-    "latitude": 59.823578,
-    "baroAltitudeM": 4952.999841504005,
-    "velocityMs": 177.68915612569734,
-    "trueTrackDeg": 166.61,
-    "verticalRateMs": 13.655039563038734,
-    "route": {
-      "origin": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      },
-      "destination": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
-      }
-    }
-  },
-  {
-    "icao24": "4acb59",
-    "callsign": "SAS332",
-    "source": "adsb.fi",
-    "longitude": 11.385269,
-    "latitude": 60.832975,
-    "baroAltitudeM": 9334.49970129601,
-    "velocityMs": 212.67138721008476,
-    "trueTrackDeg": 2.36,
-    "verticalRateMs": 13.655039563038734,
-    "route": {
-      "origin": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      },
-      "destination": {
-        "icao": "ENVA",
-        "name": "Trondheim Airport, Værnes",
-        "municipality": "Trondheim",
-        "latitude": 63.4578,
-        "longitude": 10.924
-      }
-    }
-  },
-  {
-    "icao24": "4ca7ef",
-    "callsign": "SAS454",
-    "source": "adsb.fi",
-    "longitude": 11.462623,
-    "latitude": 60.375,
-    "baroAltitudeM": 2011.679935626242,
-    "velocityMs": 110.60558357563673,
-    "trueTrackDeg": 336.42,
-    "verticalRateMs": -2.926079906365443,
-    "route": {
-      "origin": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
-      },
-      "destination": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      }
-    }
-  },
-  {
-    "icao24": "3c64ac",
-    "callsign": "DLH858",
-    "source": "adsb.fi",
-    "longitude": 11.634048,
-    "latitude": 59.687697,
-    "baroAltitudeM": 5798.819814437766,
-    "velocityMs": 171.0013766536821,
-    "trueTrackDeg": 18.05,
-    "verticalRateMs": -6.827519781519367,
-    "route": {
-      "origin": {
-        "icao": "EDDF",
-        "name": "Frankfurt am Main Airport",
-        "municipality": "Frankfurt am Main",
-        "latitude": 50.03333,
-        "longitude": 8.57056
-      },
-      "destination": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      }
-    }
-  },
-  {
-    "icao24": "478772",
-    "callsign": "NOZ31EZ",
-    "source": "adsb.fi",
-    "longitude": 11.669148,
-    "latitude": 60.616646,
-    "baroAltitudeM": 3063.2399019763234,
-    "velocityMs": 107.72469395692248,
-    "trueTrackDeg": 214.3,
-    "verticalRateMs": -7.152639771115527,
-    "route": {
-      "origin": {
-        "icao": "ENDU",
-        "name": "Bardufoss Airport",
-        "municipality": "Målselv",
-        "latitude": 69.0558,
-        "longitude": 18.5404
-      },
-      "destination": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      }
-    }
-  },
-  {
-    "icao24": "4aca14",
-    "callsign": "NSZ3220",
-    "source": "adsb.fi",
-    "longitude": 11.832668,
-    "latitude": 59.994569,
-    "baroAltitudeM": 3665.2198827129637,
-    "velocityMs": 151.45248281240674,
-    "trueTrackDeg": 18,
-    "verticalRateMs": -4.5516798543462444,
-    "route": {
-      "origin": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
-      },
-      "destination": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      }
-    }
-  },
-  {
-    "icao24": "040124",
-    "callsign": "ETH714",
-    "source": "adsb.fi",
-    "longitude": 13.145236,
-    "latitude": 59.89397,
-    "baroAltitudeM": 7520.939759329928,
-    "velocityMs": 136.43070122911098,
-    "trueTrackDeg": 271.95,
-    "verticalRateMs": -8.127999739904007,
-    "route": {
-      "origin": {
-        "icao": "HAAB",
-        "name": "Addis Ababa Bole International Airport",
-        "municipality": "Addis Ababa",
-        "latitude": 8.97789,
-        "longitude": 38.7993
-      },
-      "destination": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
-      }
-    }
-  },
-  {
-    "icao24": "3c666a",
-    "callsign": "DLH4EV",
-    "source": "adsb.fi",
-    "longitude": 13.568373,
-    "latitude": 57.051865,
-    "baroAltitudeM": 11269.979639360652,
-    "velocityMs": 242.8178392916304,
-    "trueTrackDeg": 29.44,
-    "verticalRateMs": -0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "LSZH",
-        "name": "Zürich Airport",
-        "municipality": "Zurich",
-        "latitude": 47.45806,
-        "longitude": 8.54806
-      },
-      "destination": {
-        "icao": "EDDF",
-        "name": "Frankfurt am Main Airport",
-        "municipality": "Frankfurt am Main",
-        "latitude": 50.03333,
-        "longitude": 8.57056
-      }
-    }
-  },
-  {
-    "icao24": "461f6a",
-    "callsign": "FIN6EN",
-    "source": "adsb.fi",
-    "longitude": 13.610643,
-    "latitude": 58.825333,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 187.7208253337202,
-    "trueTrackDeg": 250.97,
-    "verticalRateMs": -0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "EGCC",
-        "name": "Manchester Airport",
-        "municipality": "Manchester",
-        "latitude": 53.34938,
-        "longitude": -2.27952
-      }
-    }
-  },
-  {
-    "icao24": "471d6f",
-    "callsign": "WZZ5544",
-    "source": "adsb.fi",
-    "longitude": 13.862499,
-    "latitude": 56.431641,
-    "baroAltitudeM": 11590.019629119372,
-    "velocityMs": 200.94205090531958,
-    "trueTrackDeg": 325.01,
-    "verticalRateMs": 0,
-    "route": null
-  },
-  {
-    "icao24": "4caf16",
-    "callsign": "SAS36F",
-    "source": "adsb.fi",
-    "longitude": 14.365139,
-    "latitude": 56.227329,
-    "baroAltitudeM": 8138.159739578889,
-    "velocityMs": 240.39994979020952,
-    "trueTrackDeg": 54.41,
-    "verticalRateMs": 5.527039823134725,
-    "route": {
-      "origin": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
-      },
-      "destination": {
-        "icao": "EETN",
-        "name": "Lennart Meri Tallinn Airport",
-        "municipality": "Tallinn",
-        "latitude": 59.4133,
-        "longitude": 24.8328
-      }
-    }
-  },
-  {
-    "icao24": "4aca8d",
-    "callsign": "NSZ2002",
-    "source": "adsb.fi",
-    "longitude": 14.786556,
-    "latitude": 59.608092,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 189.36704797298552,
-    "trueTrackDeg": 290.85,
-    "verticalRateMs": -0.32511998959616034,
     "route": {
       "origin": {
         "icao": "EVRA",
@@ -894,6 +591,258 @@
         "longitude": 23.9711
       },
       "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "5110aa",
+    "callsign": "AEG7004",
+    "source": "adsb.fi",
+    "longitude": 25.220292,
+    "latitude": 59.462356,
+    "baroAltitudeM": 952.499969520001,
+    "velocityMs": 89.51335601005019,
+    "trueTrackDeg": 163,
+    "verticalRateMs": null,
+    "route": null
+  },
+  {
+    "icao24": "461fa3",
+    "callsign": "FIN5X",
+    "source": "adsb.fi",
+    "longitude": 25.335592,
+    "latitude": 62.467621,
+    "baroAltitudeM": 11887.199619609612,
+    "velocityMs": 223.32038990783212,
+    "trueTrackDeg": 181.32,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EFKT",
+        "name": "Kittilä Airport",
+        "municipality": "Kittilä",
+        "latitude": 67.701,
+        "longitude": 24.8468
+      },
+      "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "461fa5",
+    "callsign": "FIN14J",
+    "source": "adsb.fi",
+    "longitude": 25.436783,
+    "latitude": 64.449804,
+    "baroAltitudeM": 10667.99965862401,
+    "velocityMs": 238.80517160842126,
+    "trueTrackDeg": 181.48,
+    "verticalRateMs": -0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "EFRO",
+        "name": "Rovaniemi Airport",
+        "municipality": "Rovaniemi",
+        "latitude": 66.5648,
+        "longitude": 25.8304
+      },
+      "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "461fa0",
+    "callsign": "FIN5ZR",
+    "source": "adsb.fi",
+    "longitude": 25.464706,
+    "latitude": 64.937858,
+    "baroAltitudeM": 11574.779629607052,
+    "velocityMs": 227.4873909634724,
+    "trueTrackDeg": 181.56,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EFIV",
+        "name": "Ivalo Airport",
+        "municipality": "Ivalo",
+        "latitude": 68.6073,
+        "longitude": 27.4053
+      },
+      "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "4a81f8",
+    "callsign": "SVF680",
+    "source": "adsb.fi",
+    "longitude": 27.072949,
+    "latitude": 63.571364,
+    "baroAltitudeM": 12496.799600102413,
+    "velocityMs": 228.92783577282952,
+    "trueTrackDeg": 31.12,
+    "verticalRateMs": 2.926079906365443,
+    "route": null
+  },
+  {
+    "icao24": "152063",
+    "callsign": "SVR371",
+    "source": "adsb.fi",
+    "longitude": 27.774957,
+    "latitude": 59.823524,
+    "baroAltitudeM": 10363.19966837761,
+    "velocityMs": 165.6511530760699,
+    "trueTrackDeg": 300.06,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "UUDD",
+        "name": "Domodedovo International Airport",
+        "municipality": "Moscow",
+        "latitude": 55.4088,
+        "longitude": 37.9063
+      },
+      "destination": {
+        "icao": "UMKK",
+        "name": "Khrabrovo Airport",
+        "municipality": "Kaliningrad",
+        "latitude": 54.89,
+        "longitude": 20.5926
+      }
+    }
+  },
+  {
+    "icao24": "47a1bc",
+    "callsign": "LNOYF",
+    "source": "adsb.fi",
+    "longitude": 14.43204,
+    "latitude": 67.267937,
+    "baroAltitudeM": 434.3399861011205,
+    "velocityMs": 48.10056774103272,
+    "trueTrackDeg": 83.86,
+    "verticalRateMs": 0.6502399791923207,
+    "route": null
+  },
+  {
+    "icao24": "478512",
+    "callsign": "WIF8XA",
+    "source": "adsb.fi",
+    "longitude": 16.306458,
+    "latitude": 68.212342,
+    "baroAltitudeM": 7619.999756160008,
+    "velocityMs": 171.87593243079178,
+    "trueTrackDeg": 26.49,
+    "verticalRateMs": 0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "ENVA",
+        "name": "Trondheim Airport, Værnes",
+        "municipality": "Trondheim",
+        "latitude": 63.4578,
+        "longitude": 10.924
+      },
+      "destination": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      }
+    }
+  },
+  {
+    "icao24": "4785bf",
+    "callsign": "WIF1324",
+    "source": "adsb.fi",
+    "longitude": 17.218846,
+    "latitude": 68.921265,
+    "baroAltitudeM": 7498.079760061448,
+    "velocityMs": 156.54548410263376,
+    "trueTrackDeg": 30.19,
+    "verticalRateMs": -4.226559864750084,
+    "route": {
+      "origin": {
+        "icao": "ENBO",
+        "name": "Bodø Airport",
+        "municipality": "Bodø",
+        "latitude": 67.2692,
+        "longitude": 14.3653
+      },
+      "destination": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      }
+    }
+  },
+  {
+    "icao24": "4d2434",
+    "callsign": "WZZ44LA",
+    "source": "adsb.fi",
+    "longitude": 17.996259,
+    "latitude": 68.639511,
+    "baroAltitudeM": 7757.159751770888,
+    "velocityMs": 193.73982685853395,
+    "trueTrackDeg": 183.2,
+    "verticalRateMs": 5.527039823134725,
+    "route": {
+      "origin": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      },
+      "destination": {
+        "icao": "EPGD",
+        "name": "Gdańsk Lech Wałęsa Airport",
+        "municipality": "Gdańsk",
+        "latitude": 54.3776,
+        "longitude": 18.4662
+      }
+    }
+  },
+  {
+    "icao24": "4acb58",
+    "callsign": "SAS44Z",
+    "source": "adsb.fi",
+    "longitude": 18.513611,
+    "latitude": 69.349939,
+    "baroAltitudeM": 4739.639848331525,
+    "velocityMs": 168.89215389712345,
+    "trueTrackDeg": 207.19,
+    "verticalRateMs": 12.679679594250253,
+    "route": {
+      "origin": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      },
+      "destination": {
         "icao": "ENGM",
         "name": "Oslo Airport, Gardermoen",
         "municipality": "Oslo",
@@ -903,15 +852,69 @@
     }
   },
   {
-    "icao24": "461f6c",
-    "callsign": "FIN52V",
+    "icao24": "4783cc",
+    "callsign": "WIF862",
     "source": "adsb.fi",
-    "longitude": 15.432186,
-    "latitude": 55.745188,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 193.68838240105688,
-    "trueTrackDeg": 231.58,
-    "verticalRateMs": -0.32511998959616034,
+    "longitude": 18.951416,
+    "latitude": 69.730911,
+    "baroAltitudeM": 556.2599821996806,
+    "velocityMs": 62.55646029208105,
+    "trueTrackDeg": 135.67,
+    "verticalRateMs": null,
+    "route": {
+      "origin": {
+        "icao": "ENAN",
+        "name": "Andøya Airport, Andenes",
+        "municipality": "Andenes",
+        "latitude": 69.2925,
+        "longitude": 16.1442
+      },
+      "destination": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      }
+    }
+  },
+  {
+    "icao24": "408086",
+    "callsign": "TOM2HW",
+    "source": "adsb.fi",
+    "longitude": 19.1389,
+    "latitude": 65.772912,
+    "baroAltitudeM": 10667.99965862401,
+    "velocityMs": 239.16528281076054,
+    "trueTrackDeg": 43,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EGGD",
+        "name": "Bristol Airport",
+        "municipality": "Bristol",
+        "latitude": 51.3827,
+        "longitude": -2.71909
+      },
+      "destination": {
+        "icao": "GCFV",
+        "name": "Fuerteventura Airport",
+        "municipality": "Fuerteventura Island",
+        "latitude": 28.4527,
+        "longitude": -13.8638
+      }
+    }
+  },
+  {
+    "icao24": "461f35",
+    "callsign": "FIN541",
+    "source": "adsb.fi",
+    "longitude": 21.327788,
+    "latitude": 69.586704,
+    "baroAltitudeM": 6530.339791029127,
+    "velocityMs": 188.9040478556921,
+    "trueTrackDeg": 300.62,
+    "verticalRateMs": -12.354559604654092,
     "route": {
       "origin": {
         "icao": "EFHK",
@@ -921,117 +924,24 @@
         "longitude": 24.9633
       },
       "destination": {
-        "icao": "EBBR",
-        "name": "Brussels Airport",
-        "municipality": "Brussels",
-        "latitude": 50.9014,
-        "longitude": 4.48444
+        "icao": "EFRO",
+        "name": "Rovaniemi Airport",
+        "municipality": "Rovaniemi",
+        "latitude": 66.5648,
+        "longitude": 25.8304
       }
     }
-  },
-  {
-    "icao24": "3c64a5",
-    "callsign": "DLH3AA",
-    "source": "adsb.fi",
-    "longitude": 15.536998,
-    "latitude": 56.549469,
-    "baroAltitudeM": 10363.19966837761,
-    "velocityMs": 216.37538814843168,
-    "trueTrackDeg": 193.47,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "EDDM",
-        "name": "Munich Airport",
-        "municipality": "Munich",
-        "latitude": 48.3538,
-        "longitude": 11.7861
-      },
-      "destination": {
-        "icao": "EDDF",
-        "name": "Frankfurt am Main Airport",
-        "municipality": "Frankfurt am Main",
-        "latitude": 50.03333,
-        "longitude": 8.57056
-      }
-    }
-  },
-  {
-    "icao24": "4bab48",
-    "callsign": "THY5YD",
-    "source": "adsb.fi",
-    "longitude": 15.70015,
-    "latitude": 56.425036,
-    "baroAltitudeM": 11277.599639116812,
-    "velocityMs": 247.34495154960996,
-    "trueTrackDeg": 153.43,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "ENGM",
-        "name": "Oslo Airport, Gardermoen",
-        "municipality": "Oslo",
-        "latitude": 60.1939,
-        "longitude": 11.1004
-      },
-      "destination": {
-        "icao": "LTFM",
-        "name": "İstanbul Airport",
-        "municipality": "Arnavutköy, Istanbul",
-        "latitude": 41.2613,
-        "longitude": 28.74195
-      }
-    }
-  },
-  {
-    "icao24": "4aca86",
-    "callsign": "NSZ4ZE",
-    "source": "adsb.fi",
-    "longitude": 15.797333,
-    "latitude": 58.14435,
-    "baroAltitudeM": 9890.75968349569,
-    "velocityMs": 207.93849712219705,
-    "trueTrackDeg": 217.66,
-    "verticalRateMs": 6.502399791923207,
-    "route": {
-      "origin": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
-      },
-      "destination": {
-        "icao": "LEAL",
-        "name": "Alicante-Elche Miguel Hernández Airport",
-        "municipality": "Alicante",
-        "latitude": 38.2822,
-        "longitude": -0.55816
-      }
-    }
-  },
-  {
-    "icao24": "3908c0",
-    "callsign": "FGCGA",
-    "source": "adsb.fi",
-    "longitude": 15.811432,
-    "latitude": 58.176471,
-    "baroAltitudeM": 1059.1799661062412,
-    "velocityMs": 124.44414263696059,
-    "trueTrackDeg": 43.66,
-    "verticalRateMs": null,
-    "route": null
   },
   {
     "icao24": "3c56f1",
     "callsign": "EWG3XJ",
     "source": "adsb.fi",
-    "longitude": 16.203129,
-    "latitude": 60.814316,
-    "baroAltitudeM": 11292.839638629132,
-    "velocityMs": 233.9693926055795,
-    "trueTrackDeg": 26.51,
-    "verticalRateMs": -0.32511998959616034,
+    "longitude": 23.993879,
+    "latitude": 67.444649,
+    "baroAltitudeM": 3947.159873690884,
+    "velocityMs": 178.46082298785294,
+    "trueTrackDeg": 24.35,
+    "verticalRateMs": -9.103359708692489,
     "route": {
       "origin": {
         "icao": "GCRR",
@@ -1050,15 +960,177 @@
     }
   },
   {
-    "icao24": "45ab28",
-    "callsign": "FIN5ZL",
+    "icao24": "478089",
+    "callsign": "WIF2J",
     "source": "adsb.fi",
-    "longitude": 16.476746,
-    "latitude": 58.924193,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 188.28671436596764,
-    "trueTrackDeg": 250.03,
-    "verticalRateMs": 0,
+    "longitude": 24.775848,
+    "latitude": 70.716992,
+    "baroAltitudeM": 3223.259896855683,
+    "velocityMs": 118.57947448457799,
+    "trueTrackDeg": 288.99,
+    "verticalRateMs": null,
+    "route": {
+      "origin": {
+        "icao": "ENVD",
+        "name": "Vadsø Airport",
+        "municipality": "Vadsø",
+        "latitude": 70.0653,
+        "longitude": 29.8447
+      },
+      "destination": {
+        "icao": "ENHF",
+        "name": "Hammerfest Airport",
+        "municipality": "Hammerfest",
+        "latitude": 70.6797,
+        "longitude": 23.6686
+      }
+    }
+  },
+  {
+    "icao24": "4acb45",
+    "callsign": "SAS43A",
+    "source": "adsb.fi",
+    "longitude": 10.635239,
+    "latitude": 59.44367,
+    "baroAltitudeM": 8237.219736408968,
+    "velocityMs": 181.084490319182,
+    "trueTrackDeg": 199.41,
+    "verticalRateMs": 8.453119729500168,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "EGLL",
+        "name": "London Heathrow Airport",
+        "municipality": "London",
+        "latitude": 51.4706,
+        "longitude": -0.46194
+      }
+    }
+  },
+  {
+    "icao24": "45caaf",
+    "callsign": "DTR72F",
+    "source": "adsb.fi",
+    "longitude": 10.833991,
+    "latitude": 60.221278,
+    "baroAltitudeM": 1318.2599578156814,
+    "velocityMs": 109.93680562843521,
+    "trueTrackDeg": 312.72,
+    "verticalRateMs": 0.6502399791923207,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ENFL",
+        "name": "Florø Airport",
+        "municipality": "Florø",
+        "latitude": 61.5836,
+        "longitude": 5.02472
+      }
+    }
+  },
+  {
+    "icao24": "4ab821",
+    "callsign": "NOZ44A",
+    "source": "adsb.fi",
+    "longitude": 11.030179,
+    "latitude": 60.159576,
+    "baroAltitudeM": 1142.9999634240012,
+    "velocityMs": 78.55568656744059,
+    "trueTrackDeg": 246.46,
+    "verticalRateMs": 11.37919963586561,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      }
+    }
+  },
+  {
+    "icao24": "479227",
+    "callsign": "NOZ526",
+    "source": "adsb.fi",
+    "longitude": 11.101292,
+    "latitude": 60.164531,
+    "baroAltitudeM": 769.6199753721608,
+    "velocityMs": 86.11802181656553,
+    "trueTrackDeg": 195.95,
+    "verticalRateMs": 6.502399791923207,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ENZV",
+        "name": "Stavanger Airport, Sola",
+        "municipality": "Stavanger",
+        "latitude": 58.8767,
+        "longitude": 5.63778
+      }
+    }
+  },
+  {
+    "icao24": "4792d3",
+    "callsign": "NOZ609",
+    "source": "adsb.fi",
+    "longitude": 11.10757,
+    "latitude": 60.243577,
+    "baroAltitudeM": 487.6799843942405,
+    "velocityMs": 71.6621292655172,
+    "trueTrackDeg": 195.83,
+    "verticalRateMs": -3.5763198855577634,
+    "route": {
+      "origin": {
+        "icao": "ENBR",
+        "name": "Bergen Airport, Flesland",
+        "municipality": "Bergen",
+        "latitude": 60.2934,
+        "longitude": 5.21814
+      },
+      "destination": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      }
+    }
+  },
+  {
+    "icao24": "461e1b",
+    "callsign": "FIN823",
+    "source": "adsb.fi",
+    "longitude": 11.156616,
+    "latitude": 59.671738,
+    "baroAltitudeM": 12191.999609856013,
+    "velocityMs": 188.69827002578398,
+    "trueTrackDeg": 262.95,
+    "verticalRateMs": -0.32511998959616034,
     "route": {
       "origin": {
         "icao": "EFHK",
@@ -1066,6 +1138,942 @@
         "municipality": "Helsinki",
         "latitude": 60.3172,
         "longitude": 24.9633
+      },
+      "destination": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      }
+    }
+  },
+  {
+    "icao24": "47a05e",
+    "callsign": "NSZ4102",
+    "source": "adsb.fi",
+    "longitude": 11.215242,
+    "latitude": 60.081848,
+    "baroAltitudeM": 2339.3399251411224,
+    "velocityMs": 149.18892668341698,
+    "trueTrackDeg": 105.81,
+    "verticalRateMs": 13.004799583846413,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      }
+    }
+  },
+  {
+    "icao24": "4a80ce",
+    "callsign": "APF3136",
+    "source": "adsb.fi",
+    "longitude": 11.257042,
+    "latitude": 60.484184,
+    "baroAltitudeM": 4206.239865400325,
+    "velocityMs": 107.00447155224391,
+    "trueTrackDeg": 357,
+    "verticalRateMs": -1.971039936926722,
+    "route": null
+  },
+  {
+    "icao24": "48e95f",
+    "callsign": "LOT4EB",
+    "source": "adsb.fi",
+    "longitude": 11.473515,
+    "latitude": 59.395628,
+    "baroAltitudeM": 6537.959790785287,
+    "velocityMs": 201.2507176501818,
+    "trueTrackDeg": 351.62,
+    "verticalRateMs": -9.42847969828865,
+    "route": {
+      "origin": {
+        "icao": "EPWA",
+        "name": "Warsaw Chopin Airport",
+        "municipality": "Warsaw",
+        "latitude": 52.1657,
+        "longitude": 20.9671
+      },
+      "destination": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      }
+    }
+  },
+  {
+    "icao24": "4aca72",
+    "callsign": "SAS89C",
+    "source": "adsb.fi",
+    "longitude": 11.506663,
+    "latitude": 60.437576,
+    "baroAltitudeM": 4930.139842235525,
+    "velocityMs": 187.46360304633498,
+    "trueTrackDeg": 5.04,
+    "verticalRateMs": 14.305279542231053,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      }
+    }
+  },
+  {
+    "icao24": "06a2f5",
+    "callsign": "QTR97C",
+    "source": "adsb.fi",
+    "longitude": 11.607719,
+    "latitude": 59.924461,
+    "baroAltitudeM": 3413.7598907596835,
+    "velocityMs": 199.39871718100838,
+    "trueTrackDeg": 127.14,
+    "verticalRateMs": 4.5516798543462444,
+    "route": null
+  },
+  {
+    "icao24": "47bfb3",
+    "callsign": "NOZ4RZ",
+    "source": "adsb.fi",
+    "longitude": 11.685181,
+    "latitude": 61.899766,
+    "baroAltitudeM": 10744.19965618561,
+    "velocityMs": 248.63106298653597,
+    "trueTrackDeg": 2.13,
+    "verticalRateMs": 7.477759760711687,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ENBO",
+        "name": "Bodø Airport",
+        "municipality": "Bodø",
+        "latitude": 67.2692,
+        "longitude": 14.3653
+      }
+    }
+  },
+  {
+    "icao24": "4cad91",
+    "callsign": "SAS68U",
+    "source": "adsb.fi",
+    "longitude": 11.818359,
+    "latitude": 57.732223,
+    "baroAltitudeM": 11574.779629607052,
+    "velocityMs": 221.93138955595202,
+    "trueTrackDeg": 350.12,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      },
+      "destination": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      }
+    }
+  },
+  {
+    "icao24": "4ab824",
+    "callsign": "NOZ2MP",
+    "source": "adsb.fi",
+    "longitude": 11.942342,
+    "latitude": 61.993475,
+    "baroAltitudeM": 11856.719620584972,
+    "velocityMs": 215.34649899889087,
+    "trueTrackDeg": 173.55,
+    "verticalRateMs": -6.502399791923207,
+    "route": {
+      "origin": {
+        "icao": "ENBO",
+        "name": "Bodø Airport",
+        "municipality": "Bodø",
+        "latitude": 67.2692,
+        "longitude": 14.3653
+      },
+      "destination": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      }
+    }
+  },
+  {
+    "icao24": "47c0fd",
+    "callsign": "NOZ8434",
+    "source": "adsb.fi",
+    "longitude": 11.965058,
+    "latitude": 59.409175,
+    "baroAltitudeM": 6294.119798588166,
+    "velocityMs": 193.63693794357982,
+    "trueTrackDeg": 182.74,
+    "verticalRateMs": 7.802879750307848,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "LIMC",
+        "name": "Malpensa International Airport",
+        "municipality": "Milan",
+        "latitude": 45.6306,
+        "longitude": 8.72811
+      }
+    }
+  },
+  {
+    "icao24": "408213",
+    "callsign": "EXS83NF",
+    "source": "adsb.fi",
+    "longitude": 12.247314,
+    "latitude": 62.150162,
+    "baroAltitudeM": 11269.979639360652,
+    "velocityMs": 269.5689571796914,
+    "trueTrackDeg": 43.99,
+    "verticalRateMs": 0,
+    "route": null
+  },
+  {
+    "icao24": "4acaa4",
+    "callsign": "SAS145",
+    "source": "adsb.fi",
+    "longitude": 12.325373,
+    "latitude": 57.712875,
+    "baroAltitudeM": 457.1999853696005,
+    "velocityMs": 54.0681248083694,
+    "trueTrackDeg": 206.57,
+    "verticalRateMs": -2.926079906365443,
+    "route": {
+      "origin": {
+        "icao": "ESGG",
+        "name": "Gothenburg-Landvetter Airport",
+        "municipality": "Gothenburg",
+        "latitude": 57.6628,
+        "longitude": 12.2798
+      },
+      "destination": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      }
+    }
+  },
+  {
+    "icao24": "4ab572",
+    "callsign": "SEMKR",
+    "source": "adsb.fi",
+    "longitude": 12.369276,
+    "latitude": 58.190918,
+    "baroAltitudeM": 975.359968788481,
+    "velocityMs": 66.72346134772131,
+    "trueTrackDeg": 152.45,
+    "verticalRateMs": 0.32511998959616034,
+    "route": null
+  },
+  {
+    "icao24": "4a91fa",
+    "callsign": "SAS434",
+    "source": "adsb.fi",
+    "longitude": 12.435059,
+    "latitude": 57.832636,
+    "baroAltitudeM": 967.739969032321,
+    "velocityMs": 90.43935624463693,
+    "trueTrackDeg": 205.98,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      },
+      "destination": {
+        "icao": "ESGG",
+        "name": "Gothenburg-Landvetter Airport",
+        "municipality": "Gothenburg",
+        "latitude": 57.6628,
+        "longitude": 12.2798
+      }
+    }
+  },
+  {
+    "icao24": "4cad96",
+    "callsign": "SAS7849",
+    "source": "adsb.fi",
+    "longitude": 12.54807,
+    "latitude": 56.838327,
+    "baroAltitudeM": 8130.539739822729,
+    "velocityMs": 206.85816351517923,
+    "trueTrackDeg": 165.89,
+    "verticalRateMs": 10.07871967748097,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "HEGN",
+        "name": "Hurghada International Airport",
+        "municipality": "Hurghada",
+        "latitude": 27.18033,
+        "longitude": 33.80729
+      }
+    }
+  },
+  {
+    "icao24": "48c2ae",
+    "callsign": "RYR24GV",
+    "source": "adsb.fi",
+    "longitude": 12.624664,
+    "latitude": 56.937424,
+    "baroAltitudeM": 12191.999609856013,
+    "velocityMs": 215.29505454141383,
+    "trueTrackDeg": 330.99,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "LKPR",
+        "name": "Václav Havel Airport Prague",
+        "municipality": "Prague",
+        "latitude": 50.1008,
+        "longitude": 14.26
+      },
+      "destination": {
+        "icao": "LEZL",
+        "name": "Sevilla Airport",
+        "municipality": "Sevilla",
+        "latitude": 37.418,
+        "longitude": -5.89311
+      }
+    }
+  },
+  {
+    "icao24": "4caf7e",
+    "callsign": "SAS99Y",
+    "source": "adsb.fi",
+    "longitude": 13.626051,
+    "latitude": 56.264664,
+    "baroAltitudeM": 8641.079723485449,
+    "velocityMs": 232.94050345603867,
+    "trueTrackDeg": 36.29,
+    "verticalRateMs": 7.152639771115527,
+    "route": {
+      "origin": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      },
+      "destination": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      }
+    }
+  },
+  {
+    "icao24": "78026e",
+    "callsign": "CAO3155",
+    "source": "adsb.fi",
+    "longitude": 13.728083,
+    "latitude": 56.257645,
+    "baroAltitudeM": 10363.19966837761,
+    "velocityMs": 206.39516339788585,
+    "trueTrackDeg": 212.07,
+    "verticalRateMs": 0,
+    "route": null
+  },
+  {
+    "icao24": "4acb43",
+    "callsign": "SAS4472",
+    "source": "adsb.fi",
+    "longitude": 13.760376,
+    "latitude": 62.242264,
+    "baroAltitudeM": 11277.599639116812,
+    "velocityMs": 266.533734188546,
+    "trueTrackDeg": 33.9,
+    "verticalRateMs": -0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ENKR",
+        "name": "Kirkenes Airport, Høybuktmoen",
+        "municipality": "Kirkenes",
+        "latitude": 69.7258,
+        "longitude": 29.8913
+      }
+    }
+  },
+  {
+    "icao24": "4ab5d0",
+    "callsign": "SAS2497",
+    "source": "adsb.fi",
+    "longitude": 13.893452,
+    "latitude": 58.018707,
+    "baroAltitudeM": 5486.399824435206,
+    "velocityMs": 120.27714158132032,
+    "trueTrackDeg": 228.47,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "EKBI",
+        "name": "Billund Airport",
+        "municipality": "Billund",
+        "latitude": 55.7403,
+        "longitude": 9.15178
+      }
+    }
+  },
+  {
+    "icao24": "4aca75",
+    "callsign": "SAS96X",
+    "source": "adsb.fi",
+    "longitude": 13.919861,
+    "latitude": 59.872879,
+    "baroAltitudeM": 12077.699613513612,
+    "velocityMs": 190.03582592018702,
+    "trueTrackDeg": 278.88,
+    "verticalRateMs": 0.975359968788481,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ENBR",
+        "name": "Bergen Airport, Flesland",
+        "municipality": "Bergen",
+        "latitude": 60.2934,
+        "longitude": 5.21814
+      }
+    }
+  },
+  {
+    "icao24": "4ab828",
+    "callsign": "NOZ8430",
+    "source": "adsb.fi",
+    "longitude": 14.143034,
+    "latitude": 60.068447,
+    "baroAltitudeM": 8915.39971470721,
+    "velocityMs": 251.7177304351584,
+    "trueTrackDeg": 98.46,
+    "verticalRateMs": 6.502399791923207,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "LEMG",
+        "name": "Málaga-Costa del Sol Airport",
+        "municipality": "Málaga",
+        "latitude": 36.6749,
+        "longitude": -4.49911
+      }
+    }
+  },
+  {
+    "icao24": "4ab56b",
+    "callsign": "SAS105",
+    "source": "adsb.fi",
+    "longitude": 14.207811,
+    "latitude": 56.652466,
+    "baroAltitudeM": 4876.7998439424055,
+    "velocityMs": 125.93603190379476,
+    "trueTrackDeg": 208.55,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESMS",
+        "name": "Malmö Sturup Airport",
+        "municipality": "Malmö",
+        "latitude": 55.53631,
+        "longitude": 13.3762
+      }
+    }
+  },
+  {
+    "icao24": "4cad86",
+    "callsign": "SAS55P",
+    "source": "adsb.fi",
+    "longitude": 14.245479,
+    "latitude": 59.875907,
+    "baroAltitudeM": 10972.799648870412,
+    "velocityMs": 179.07815647757744,
+    "trueTrackDeg": 278.76,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      }
+    }
+  },
+  {
+    "icao24": "4ab562",
+    "callsign": "SAS177",
+    "source": "adsb.fi",
+    "longitude": 14.274931,
+    "latitude": 57.503036,
+    "baroAltitudeM": 4884.419843698565,
+    "velocityMs": 127.47936562810597,
+    "trueTrackDeg": 219.92,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESTA",
+        "name": "Ängelholm-Helsingborg Airport",
+        "municipality": "Ängelholm",
+        "latitude": 56.2961,
+        "longitude": 12.8471
+      }
+    }
+  },
+  {
+    "icao24": "407ac3",
+    "callsign": "TOM3AG",
+    "source": "adsb.fi",
+    "longitude": 14.278768,
+    "latitude": 63.107529,
+    "baroAltitudeM": 11277.599639116812,
+    "velocityMs": 272.86140245822196,
+    "trueTrackDeg": 44.24,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "GCLP",
+        "name": "Gran Canaria Airport",
+        "municipality": "Gran Canaria Island",
+        "latitude": 27.9319,
+        "longitude": -15.3866
+      },
+      "destination": {
+        "icao": "EGKK",
+        "name": "London Gatwick Airport",
+        "municipality": "London",
+        "latitude": 51.1481,
+        "longitude": -0.19028
+      }
+    }
+  },
+  {
+    "icao24": "459a62",
+    "callsign": "FRO900",
+    "source": "adsb.fi",
+    "longitude": 14.303668,
+    "latitude": 56.752392,
+    "baroAltitudeM": 7619.999756160008,
+    "velocityMs": 196.51782756229412,
+    "trueTrackDeg": 20.85,
+    "verticalRateMs": 0.16255999479808017,
+    "route": null
+  },
+  {
+    "icao24": "4601f8",
+    "callsign": "FIN50A",
+    "source": "adsb.fi",
+    "longitude": 14.510284,
+    "latitude": 59.876175,
+    "baroAltitudeM": 4259.579863693444,
+    "velocityMs": 119.04247460187135,
+    "trueTrackDeg": 278.2,
+    "verticalRateMs": 0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      },
+      "destination": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      }
+    }
+  },
+  {
+    "icao24": "488912",
+    "callsign": "BNI5T",
+    "source": "adsb.fi",
+    "longitude": 14.580895,
+    "latitude": 57.226992,
+    "baroAltitudeM": 8839.19971714561,
+    "velocityMs": 206.03505219554657,
+    "trueTrackDeg": 34.52,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "LFPB",
+        "name": "Paris-Le Bourget Airport",
+        "municipality": "Paris",
+        "latitude": 48.9694,
+        "longitude": 2.44139
+      },
+      "destination": {
+        "icao": "LFMD",
+        "name": "Cannes-Mandelieu Airport",
+        "municipality": "Cannes",
+        "latitude": 43.542,
+        "longitude": 6.95348
+      }
+    }
+  },
+  {
+    "icao24": "406ae8",
+    "callsign": "TOM3EA",
+    "source": "adsb.fi",
+    "longitude": 14.650167,
+    "latitude": 62.736465,
+    "baroAltitudeM": 11277.599639116812,
+    "velocityMs": 260.87484386607156,
+    "trueTrackDeg": 40.6,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "DTNH",
+        "name": "Enfidha - Hammamet International Airport",
+        "municipality": "Enfidha",
+        "latitude": 36.07583,
+        "longitude": 10.43861
+      },
+      "destination": {
+        "icao": "EGNT",
+        "name": "Newcastle Airport",
+        "municipality": "Newcastle",
+        "latitude": 55.0375,
+        "longitude": -1.69167
+      }
+    }
+  },
+  {
+    "icao24": "4acb02",
+    "callsign": "NSZ37LT",
+    "source": "adsb.fi",
+    "longitude": 14.711048,
+    "latitude": 57.922028,
+    "baroAltitudeM": 11887.199619609612,
+    "velocityMs": 240.91439436497993,
+    "trueTrackDeg": 27.06,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      },
+      "destination": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      }
+    }
+  },
+  {
+    "icao24": "4cae75",
+    "callsign": "SAS51N",
+    "source": "adsb.fi",
+    "longitude": 14.960724,
+    "latitude": 59.106857,
+    "baroAltitudeM": 9936.47968203265,
+    "velocityMs": 257.582398587541,
+    "trueTrackDeg": 61.75,
+    "verticalRateMs": -13.004799583846413,
+    "route": {
+      "origin": {
+        "icao": "EGLL",
+        "name": "London Heathrow Airport",
+        "municipality": "London",
+        "latitude": 51.4706,
+        "longitude": -0.46194
+      },
+      "destination": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      }
+    }
+  },
+  {
+    "icao24": "4ba892",
+    "callsign": "THY6508",
+    "source": "adsb.fi",
+    "longitude": 15.28907,
+    "latitude": 57.492479,
+    "baroAltitudeM": 11277.599639116812,
+    "velocityMs": 255.37028691602825,
+    "trueTrackDeg": 150.03,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "LLBG",
+        "name": "Ben Gurion International Airport",
+        "municipality": "Tel Aviv",
+        "latitude": 32.0114,
+        "longitude": 34.8867
+      },
+      "destination": {
+        "icao": "LTFM",
+        "name": "İstanbul Airport",
+        "municipality": "Arnavutköy, Istanbul",
+        "latitude": 41.2613,
+        "longitude": 28.74195
+      }
+    }
+  },
+  {
+    "icao24": "4aca15",
+    "callsign": "NSZ3195",
+    "source": "adsb.fi",
+    "longitude": 15.929821,
+    "latitude": 58.484665,
+    "baroAltitudeM": 11658.599626924812,
+    "velocityMs": 202.4853846296308,
+    "trueTrackDeg": 219.43,
+    "verticalRateMs": 6.177279802327046,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      }
+    }
+  },
+  {
+    "icao24": "4aca81",
+    "callsign": "NSZ2772",
+    "source": "adsb.fi",
+    "longitude": 15.952888,
+    "latitude": 62.419009,
+    "baroAltitudeM": 11590.019629119372,
+    "velocityMs": 203.72005160907975,
+    "trueTrackDeg": 221.42,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EFRO",
+        "name": "Rovaniemi Airport",
+        "municipality": "Rovaniemi",
+        "latitude": 66.5648,
+        "longitude": 25.8304
+      },
+      "destination": {
+        "icao": "EGKK",
+        "name": "London Gatwick Airport",
+        "municipality": "London",
+        "latitude": 51.1481,
+        "longitude": -0.19028
+      }
+    }
+  },
+  {
+    "icao24": "4cacb6",
+    "callsign": "SAS7881",
+    "source": "adsb.fi",
+    "longitude": 16.253242,
+    "latitude": 57.336456,
+    "baroAltitudeM": 11582.399629363212,
+    "velocityMs": 213.8546097320567,
+    "trueTrackDeg": 196.78,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "LOWS",
+        "name": "Salzburg Airport",
+        "municipality": "Salzburg",
+        "latitude": 47.7933,
+        "longitude": 13.0043
+      }
+    }
+  },
+  {
+    "icao24": "4ab561",
+    "callsign": "SAS062",
+    "source": "adsb.fi",
+    "longitude": 16.455263,
+    "latitude": 61.063751,
+    "baroAltitudeM": 4869.179844186245,
+    "velocityMs": 125.16436504163916,
+    "trueTrackDeg": 333.12,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESNZ",
+        "name": "Åre Östersund Airport",
+        "municipality": "Östersund",
+        "latitude": 63.1944,
+        "longitude": 14.5003
+      }
+    }
+  },
+  {
+    "icao24": "4cad42",
+    "callsign": "SAS2677",
+    "source": "adsb.fi",
+    "longitude": 16.603729,
+    "latitude": 58.100964,
+    "baroAltitudeM": 11559.539630094732,
+    "velocityMs": 210.20205325118684,
+    "trueTrackDeg": 200.79,
+    "verticalRateMs": 3.2511998959616033,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "EDDB",
+        "name": "Berlin Brandenburg Airport",
+        "municipality": "Berlin",
+        "latitude": 52.35139,
+        "longitude": 13.49389
+      }
+    }
+  },
+  {
+    "icao24": "4ca536",
+    "callsign": "SAS31B",
+    "source": "adsb.fi",
+    "longitude": 17.147278,
+    "latitude": 59.465012,
+    "baroAltitudeM": 5692.139817851526,
+    "velocityMs": 157.9859289119909,
+    "trueTrackDeg": 250.8,
+    "verticalRateMs": 12.354559604654092,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
       },
       "destination": {
         "icao": "EIDW",
@@ -1077,14 +2085,227 @@
     }
   },
   {
-    "icao24": "461f62",
-    "callsign": "FIN1AB",
+    "icao24": "4ab563",
+    "callsign": "SAS49F",
     "source": "adsb.fi",
-    "longitude": 16.928603,
-    "latitude": 56.89973,
+    "longitude": 17.186096,
+    "latitude": 59.192505,
+    "baroAltitudeM": 3665.2198827129637,
+    "velocityMs": 119.29969688925655,
+    "trueTrackDeg": 210.88,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ESDF",
+        "name": "Ronneby Airport",
+        "municipality": "Ronneby",
+        "latitude": 56.2667,
+        "longitude": 15.265
+      }
+    }
+  },
+  {
+    "icao24": "4ac9e6",
+    "callsign": "SAS85Y",
+    "source": "adsb.fi",
+    "longitude": 17.190289,
+    "latitude": 59.139544,
+    "baroAltitudeM": 6987.539776398728,
+    "velocityMs": 180.77582357431976,
+    "trueTrackDeg": 217.72,
+    "verticalRateMs": 10.07871967748097,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "LEBL",
+        "name": "Josep Tarradellas Barcelona-El Prat Airport",
+        "municipality": "Barcelona",
+        "latitude": 41.2971,
+        "longitude": 2.07846
+      }
+    }
+  },
+  {
+    "icao24": "4ab515",
+    "callsign": "JON32",
+    "source": "adsb.fi",
+    "longitude": 17.298632,
+    "latitude": 59.855012,
+    "baroAltitudeM": 4709.159849306885,
+    "velocityMs": 66.87779472015244,
+    "trueTrackDeg": 309,
+    "verticalRateMs": 4.226559864750084,
+    "route": null
+  },
+  {
+    "icao24": "45ac32",
+    "callsign": "SAS847",
+    "source": "adsb.fi",
+    "longitude": 17.356567,
+    "latitude": 59.611771,
+    "baroAltitudeM": 4107.179868570244,
+    "velocityMs": 162.51304116997042,
+    "trueTrackDeg": 281.13,
+    "verticalRateMs": 13.655039563038734,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      }
+    }
+  },
+  {
+    "icao24": "459a66",
+    "callsign": "FRO673",
+    "source": "adsb.fi",
+    "longitude": 17.662628,
+    "latitude": 59.16188,
+    "baroAltitudeM": 4008.119871740164,
+    "velocityMs": 119.40258580421063,
+    "trueTrackDeg": 219.93,
+    "verticalRateMs": 11.05407964626945,
+    "route": null
+  },
+  {
+    "icao24": "47873f",
+    "callsign": "NOZ805",
+    "source": "adsb.fi",
+    "longitude": 17.675354,
+    "latitude": 59.570297,
+    "baroAltitudeM": 2415.5399227027224,
+    "velocityMs": 120.07136375141216,
+    "trueTrackDeg": 281.12,
+    "verticalRateMs": 15.930879490211856,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      }
+    }
+  },
+  {
+    "icao24": "4ab4d0",
+    "callsign": "APF282",
+    "source": "adsb.fi",
+    "longitude": 17.919739,
+    "latitude": 59.604958,
+    "baroAltitudeM": 944.879969763841,
+    "velocityMs": 83.85446568757575,
+    "trueTrackDeg": 138,
+    "verticalRateMs": 4.236719864424964,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
+        "icao": "EFMA",
+        "name": "Mariehamn Airport",
+        "municipality": "Mariehamn",
+        "latitude": 60.1222,
+        "longitude": 19.8982
+      }
+    }
+  },
+  {
+    "icao24": "48e979",
+    "callsign": "LOT6YB",
+    "source": "adsb.fi",
+    "longitude": 18.21524,
+    "latitude": 59.383896,
+    "baroAltitudeM": 3520.4398873459236,
+    "velocityMs": 162.2043744251082,
+    "trueTrackDeg": 357.64,
+    "verticalRateMs": -5.2019198335385655,
+    "route": {
+      "origin": {
+        "icao": "EDDL",
+        "name": "Düsseldorf Airport",
+        "municipality": "Düsseldorf",
+        "latitude": 51.2895,
+        "longitude": 6.76678
+      },
+      "destination": {
+        "icao": "EPWA",
+        "name": "Warsaw Chopin Airport",
+        "municipality": "Warsaw",
+        "latitude": 52.1657,
+        "longitude": 20.9671
+      }
+    }
+  },
+  {
+    "icao24": "4d2021",
+    "callsign": "WMT217",
+    "source": "adsb.fi",
+    "longitude": 18.315308,
+    "latitude": 58.084344,
+    "baroAltitudeM": 11590.019629119372,
+    "velocityMs": 204.9032741310517,
+    "trueTrackDeg": 357.7,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "LRCL",
+        "name": "Cluj-Napoca International Airport",
+        "municipality": "Cluj-Napoca",
+        "latitude": 46.7852,
+        "longitude": 23.6862
+      },
+      "destination": {
+        "icao": "LEMG",
+        "name": "Málaga-Costa del Sol Airport",
+        "municipality": "Málaga",
+        "latitude": 36.6749,
+        "longitude": -4.49911
+      }
+    }
+  },
+  {
+    "icao24": "7816a1",
+    "callsign": "CSC9003",
+    "source": "adsb.fi",
+    "longitude": 19.836502,
+    "latitude": 57.495163,
     "baroAltitudeM": 10972.799648870412,
-    "velocityMs": 207.2182747175185,
-    "trueTrackDeg": 220.57,
+    "velocityMs": 214.31760984935008,
+    "trueTrackDeg": 223.54,
     "verticalRateMs": 0,
     "route": {
       "origin": {
@@ -1104,411 +2325,42 @@
     }
   },
   {
-    "icao24": "4ac9e3",
-    "callsign": "SAS1706",
+    "icao24": "151e4f",
+    "callsign": "PBD530",
     "source": "adsb.fi",
-    "longitude": 16.956882,
-    "latitude": 57.506012,
-    "baroAltitudeM": 11894.819619365771,
-    "velocityMs": 243.6923950687401,
-    "trueTrackDeg": 51.94,
-    "verticalRateMs": 0,
+    "longitude": 20.591102,
+    "latitude": 58.138545,
+    "baroAltitudeM": 11887.199619609612,
+    "velocityMs": 214.00894310448783,
+    "trueTrackDeg": 17.93,
+    "verticalRateMs": -0.975359968788481,
     "route": {
       "origin": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
+        "icao": "UMKK",
+        "name": "Khrabrovo Airport",
+        "municipality": "Kaliningrad",
+        "latitude": 54.89,
+        "longitude": 20.5926
       },
       "destination": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
+        "icao": "ULLI",
+        "name": "Pulkovo Airport",
+        "municipality": "St. Petersburg",
+        "latitude": 59.8003,
+        "longitude": 30.2625
       }
     }
   },
   {
-    "icao24": "4d242c",
-    "callsign": "WZZ968A",
+    "icao24": "4cafd8",
+    "callsign": "SAS1608",
     "source": "adsb.fi",
-    "longitude": 16.991215,
-    "latitude": 56.472287,
-    "baroAltitudeM": 11277.599639116812,
-    "velocityMs": 234.5352816378269,
-    "trueTrackDeg": 173.58,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "ESKN",
-        "name": "Stockholm Skavsta Airport",
-        "municipality": "Stockholm",
-        "latitude": 58.7886,
-        "longitude": 16.9122
-      },
-      "destination": {
-        "icao": "EPWA",
-        "name": "Warsaw Chopin Airport",
-        "municipality": "Warsaw",
-        "latitude": 52.1657,
-        "longitude": 20.9671
-      }
-    }
-  },
-  {
-    "icao24": "4d201e",
-    "callsign": "WMT8SF",
-    "source": "adsb.fi",
-    "longitude": 17.100386,
-    "latitude": 55.488007,
-    "baroAltitudeM": 11277.599639116812,
-    "velocityMs": 228.00183553824277,
-    "trueTrackDeg": 15.04,
-    "verticalRateMs": -0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "LIRF",
-        "name": "Rome–Fiumicino Leonardo da Vinci International Airport",
-        "municipality": "Rome",
-        "latitude": 41.80453,
-        "longitude": 12.252
-      },
-      "destination": {
-        "icao": "EETN",
-        "name": "Lennart Meri Tallinn Airport",
-        "municipality": "Tallinn",
-        "latitude": 59.4133,
-        "longitude": 24.8328
-      }
-    }
-  },
-  {
-    "icao24": "461f56",
-    "callsign": "FIN47U",
-    "source": "adsb.fi",
-    "longitude": 17.244507,
-    "latitude": 57.955302,
-    "baroAltitudeM": 13106.399580595213,
-    "velocityMs": 215.08927671150568,
-    "trueTrackDeg": 235.13,
-    "verticalRateMs": -0.32511998959616034,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "EHAM",
-        "name": "Amsterdam Airport Schiphol",
-        "municipality": "Amsterdam",
-        "latitude": 52.3086,
-        "longitude": 4.76389
-      }
-    }
-  },
-  {
-    "icao24": "4cac7a",
-    "callsign": "SAS786E",
-    "source": "adsb.fi",
-    "longitude": 17.379364,
-    "latitude": 59.528091,
-    "baroAltitudeM": 4640.579851501445,
-    "velocityMs": 147.85137078901394,
-    "trueTrackDeg": 255.29,
-    "verticalRateMs": 14.305279542231053,
-    "route": {
-      "origin": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
-      },
-      "destination": {
-        "icao": "EGCC",
-        "name": "Manchester Airport",
-        "municipality": "Manchester",
-        "latitude": 53.34938,
-        "longitude": -2.27952
-      }
-    }
-  },
-  {
-    "icao24": "440aca",
-    "callsign": "MOZ866",
-    "source": "adsb.fi",
-    "longitude": 17.409731,
-    "latitude": 59.719818,
-    "baroAltitudeM": 1569.7199497689617,
-    "velocityMs": 126.29614310613404,
-    "trueTrackDeg": 188.2,
-    "verticalRateMs": 0.975359968788481,
-    "route": {
-      "origin": {
-        "icao": "LSZH",
-        "name": "Zürich Airport",
-        "municipality": "Zurich",
-        "latitude": 47.45806,
-        "longitude": 8.54806
-      },
-      "destination": {
-        "icao": "LOWW",
-        "name": "Vienna International Airport",
-        "municipality": "Vienna",
-        "latitude": 48.1103,
-        "longitude": 16.5697
-      }
-    }
-  },
-  {
-    "icao24": "459a67",
-    "callsign": "FRO671",
-    "source": "adsb.fi",
-    "longitude": 17.792358,
-    "latitude": 59.084845,
-    "baroAltitudeM": 3649.9798832006436,
-    "velocityMs": 116.98469630278974,
-    "trueTrackDeg": 217.68,
-    "verticalRateMs": 8.940799713894409,
-    "route": null
-  },
-  {
-    "icao24": "4cad95",
-    "callsign": "SAS1553",
-    "source": "adsb.fi",
-    "longitude": 17.909546,
-    "latitude": 59.628433,
-    "baroAltitudeM": 556.2599821996806,
-    "velocityMs": 76.08635260854267,
-    "trueTrackDeg": 191.31,
-    "verticalRateMs": 7.477759760711687,
-    "route": {
-      "origin": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
-      },
-      "destination": {
-        "icao": "EHAM",
-        "name": "Amsterdam Airport Schiphol",
-        "municipality": "Amsterdam",
-        "latitude": 52.3086,
-        "longitude": 4.76389
-      }
-    }
-  },
-  {
-    "icao24": "48e973",
-    "callsign": "LOT4YP",
-    "source": "adsb.fi",
-    "longitude": 17.929245,
-    "latitude": 57.511007,
-    "baroAltitudeM": 11018.519647407371,
-    "velocityMs": 226.0983906115923,
-    "trueTrackDeg": 193.15,
-    "verticalRateMs": 4.876799843942405,
-    "route": {
-      "origin": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
-      },
-      "destination": {
-        "icao": "EPWA",
-        "name": "Warsaw Chopin Airport",
-        "municipality": "Warsaw",
-        "latitude": 52.1657,
-        "longitude": 20.9671
-      }
-    }
-  },
-  {
-    "icao24": "459a66",
-    "callsign": "FRO672",
-    "source": "adsb.fi",
-    "longitude": 17.936317,
-    "latitude": 59.356291,
-    "baroAltitudeM": 45.71999853696005,
-    "velocityMs": 63.94546064396114,
-    "trueTrackDeg": 124.84,
-    "verticalRateMs": -4.5516798543462444,
-    "route": null
-  },
-  {
-    "icao24": "45ab4f",
-    "callsign": "FIN6Y",
-    "source": "adsb.fi",
-    "longitude": 19.504166,
-    "latitude": 57.240601,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 207.68127483481186,
-    "trueTrackDeg": 221.79,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "LIMC",
-        "name": "Malpensa International Airport",
-        "municipality": "Milan",
-        "latitude": 45.6306,
-        "longitude": 8.72811
-      }
-    }
-  },
-  {
-    "icao24": "4601f5",
-    "callsign": "FIN9P",
-    "source": "adsb.fi",
-    "longitude": 19.591281,
-    "latitude": 57.301429,
-    "baroAltitudeM": 5181.599834188805,
-    "velocityMs": 127.58225454306005,
-    "trueTrackDeg": 221.4,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "EFKS",
-        "name": "Kuusamo Airport",
-        "municipality": "Kuusamo",
-        "latitude": 65.9876,
-        "longitude": 29.2394
-      }
-    }
-  },
-  {
-    "icao24": "780019",
-    "callsign": "CAO3159",
-    "source": "adsb.fi",
-    "longitude": 21.912769,
-    "latitude": 58.027364,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 204.74894075862056,
-    "trueTrackDeg": 245.57,
-    "verticalRateMs": 0,
-    "route": null
-  },
-  {
-    "icao24": "782191",
-    "callsign": "HLF8811",
-    "source": "adsb.fi",
-    "longitude": 22.116211,
-    "latitude": 58.017402,
-    "baroAltitudeM": 10363.19966837761,
-    "velocityMs": 220.2337224592097,
-    "trueTrackDeg": 238.76,
-    "verticalRateMs": 0,
-    "route": null
-  },
-  {
-    "icao24": "4aca87",
-    "callsign": "NSZ4615",
-    "source": "adsb.fi",
-    "longitude": 22.47725,
-    "latitude": 55.95271,
-    "baroAltitudeM": 10667.99965862401,
-    "velocityMs": 266.482289731069,
-    "trueTrackDeg": 159.79,
-    "verticalRateMs": -0.8127999739904008,
-    "route": {
-      "origin": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
-      },
-      "destination": {
-        "icao": "HEGN",
-        "name": "Hurghada International Airport",
-        "municipality": "Hurghada",
-        "latitude": 27.18033,
-        "longitude": 33.80729
-      }
-    }
-  },
-  {
-    "icao24": "3e1dcb",
-    "callsign": "DICMD",
-    "source": "adsb.fi",
-    "longitude": 23.627763,
-    "latitude": 56.37149,
-    "baroAltitudeM": 6728.459784689287,
-    "velocityMs": 171.4129323134984,
-    "trueTrackDeg": 189.15,
-    "verticalRateMs": 10.07871967748097,
-    "route": null
-  },
-  {
-    "icao24": "4aca8f",
-    "callsign": "NSZ2826",
-    "source": "adsb.fi",
-    "longitude": 23.665066,
-    "latitude": 57.129044,
-    "baroAltitudeM": 10972.799648870412,
-    "velocityMs": 246.4703957725003,
-    "trueTrackDeg": 189.86,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "BKPR",
-        "name": "Priština Adem Jashari International Airport",
-        "municipality": "Prishtina",
-        "latitude": 42.5728,
-        "longitude": 21.0358
-      }
-    }
-  },
-  {
-    "icao24": "440404",
-    "callsign": "OEETH",
-    "source": "adsb.fi",
-    "longitude": 23.915949,
-    "latitude": 56.734497,
-    "baroAltitudeM": 2148.839931237122,
-    "velocityMs": 85.14057712450176,
-    "trueTrackDeg": 191.85,
-    "verticalRateMs": 7.152639771115527,
-    "route": null
-  },
-  {
-    "icao24": "440bc9",
-    "callsign": "BCS5780",
-    "source": "adsb.fi",
-    "longitude": 23.976598,
-    "latitude": 56.956803,
-    "baroAltitudeM": 137.15999561088015,
-    "velocityMs": 60.961682110292806,
-    "trueTrackDeg": 185.33,
-    "verticalRateMs": -3.5763198855577634,
+    "longitude": 22.492558,
+    "latitude": 56.99465,
+    "baroAltitudeM": 4610.099852476805,
+    "velocityMs": 202.8969402894471,
+    "trueTrackDeg": 78.15,
+    "verticalRateMs": -11.05407964626945,
     "route": {
       "origin": {
         "icao": "EKCH",
@@ -1527,66 +2379,27 @@
     }
   },
   {
-    "icao24": "48a5e4",
-    "callsign": "SAR2550",
+    "icao24": "505fa0",
+    "callsign": "SQF914",
     "source": "adsb.fi",
-    "longitude": 24.17387,
-    "latitude": 57.012085,
-    "baroAltitudeM": 1615.4399483059217,
-    "velocityMs": 117.13902967522085,
-    "trueTrackDeg": 4.53,
-    "verticalRateMs": -4.389119859548164,
+    "longitude": 23.418274,
+    "latitude": 56.31633,
+    "baroAltitudeM": 12191.999609856013,
+    "velocityMs": 260.8233994085945,
+    "trueTrackDeg": 186.23,
+    "verticalRateMs": -0.16255999479808017,
     "route": null
   },
   {
-    "icao24": "02006f",
-    "callsign": "RAM221M",
+    "icao24": "461e1e",
+    "callsign": "FIN5DM",
     "source": "adsb.fi",
-    "longitude": 22.269178,
-    "latitude": 55.432436,
-    "baroAltitudeM": 10363.19966837761,
-    "velocityMs": 203.72005160907975,
-    "trueTrackDeg": 247.85,
+    "longitude": 23.511257,
+    "latitude": 56.636719,
+    "baroAltitudeM": 10972.799648870412,
+    "velocityMs": 244.66983976080388,
+    "trueTrackDeg": 189.56,
     "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "UUDD",
-        "name": "Domodedovo International Airport",
-        "municipality": "Moscow",
-        "latitude": 55.4088,
-        "longitude": 37.9063
-      },
-      "destination": {
-        "icao": "GMMN",
-        "name": "Mohammed V International Airport",
-        "municipality": "Casablanca",
-        "latitude": 33.3675,
-        "longitude": -7.58997
-      }
-    }
-  },
-  {
-    "icao24": "51117f",
-    "callsign": "AEG6912",
-    "source": "adsb.fi",
-    "longitude": 23.99257,
-    "latitude": 55.773427,
-    "baroAltitudeM": 4876.7998439424055,
-    "velocityMs": 126.03892081874884,
-    "trueTrackDeg": 1,
-    "verticalRateMs": 0,
-    "route": null
-  },
-  {
-    "icao24": "4601fd",
-    "callsign": "FIN3V",
-    "source": "adsb.fi",
-    "longitude": 25.235757,
-    "latitude": 54.562225,
-    "baroAltitudeM": 563.8799819558405,
-    "velocityMs": 71.09624023326974,
-    "trueTrackDeg": 22.11,
-    "verticalRateMs": -3.901439875153924,
     "route": {
       "origin": {
         "icao": "EFHK",
@@ -1594,6 +2407,303 @@
         "municipality": "Helsinki",
         "latitude": 60.3172,
         "longitude": 24.9633
+      },
+      "destination": {
+        "icao": "LHBP",
+        "name": "Budapest Liszt Ferenc International Airport",
+        "municipality": "Budapest",
+        "latitude": 47.42976,
+        "longitude": 19.26109
+      }
+    }
+  },
+  {
+    "icao24": "45ab24",
+    "callsign": "FIN6RL",
+    "source": "adsb.fi",
+    "longitude": 23.829403,
+    "latitude": 57.640143,
+    "baroAltitudeM": 11582.399629363212,
+    "velocityMs": 243.84672844117122,
+    "trueTrackDeg": 190.02,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      },
+      "destination": {
+        "icao": "LOWW",
+        "name": "Vienna International Airport",
+        "municipality": "Vienna",
+        "latitude": 48.1103,
+        "longitude": 16.5697
+      }
+    }
+  },
+  {
+    "icao24": "4bb212",
+    "callsign": "THY3AL",
+    "source": "adsb.fi",
+    "longitude": 22.982056,
+    "latitude": 53.796464,
+    "baroAltitudeM": 10050.779678375051,
+    "velocityMs": 202.69116245953896,
+    "trueTrackDeg": 8.26,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "CYUL",
+        "name": "Montreal / Pierre Elliott Trudeau International Airport",
+        "municipality": "Montréal",
+        "latitude": 45.4706,
+        "longitude": -73.7408
+      },
+      "destination": {
+        "icao": "LTFM",
+        "name": "İstanbul Airport",
+        "municipality": "Arnavutköy, Istanbul",
+        "latitude": 41.2613,
+        "longitude": 28.74195
+      }
+    }
+  },
+  {
+    "icao24": "4c01e7",
+    "callsign": "ASL130",
+    "source": "adsb.fi",
+    "longitude": 22.997703,
+    "latitude": 53.631588,
+    "baroAltitudeM": 10058.39967813121,
+    "velocityMs": 216.06672140356943,
+    "trueTrackDeg": 25.84,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "LYBE",
+        "name": "Belgrade Nikola Tesla Airport",
+        "municipality": "Belgrade",
+        "latitude": 44.8184,
+        "longitude": 20.3091
+      },
+      "destination": {
+        "icao": "UUEE",
+        "name": "Sheremetyevo International Airport",
+        "municipality": "Moscow",
+        "latitude": 55.9726,
+        "longitude": 37.4146
+      }
+    }
+  },
+  {
+    "icao24": "461f63",
+    "callsign": "FIN59P",
+    "source": "adsb.fi",
+    "longitude": 23.022086,
+    "latitude": 54.281459,
+    "baroAltitudeM": 11879.579619853452,
+    "velocityMs": 203.72005160907975,
+    "trueTrackDeg": 24.61,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EPWA",
+        "name": "Warsaw Chopin Airport",
+        "municipality": "Warsaw",
+        "latitude": 52.1657,
+        "longitude": 20.9671
+      },
+      "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "4bb20e",
+    "callsign": "THY3TS",
+    "source": "adsb.fi",
+    "longitude": 23.313812,
+    "latitude": 54.799203,
+    "baroAltitudeM": 10660.37965886785,
+    "velocityMs": 202.69116245953896,
+    "trueTrackDeg": 8.44,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "LBWN",
+        "name": "Varna Airport",
+        "municipality": "Varna",
+        "latitude": 43.2321,
+        "longitude": 27.8251
+      },
+      "destination": {
+        "icao": "LTFM",
+        "name": "İstanbul Airport",
+        "municipality": "Arnavutköy, Istanbul",
+        "latitude": 41.2613,
+        "longitude": 28.74195
+      }
+    }
+  },
+  {
+    "icao24": "4d2402",
+    "callsign": "WZZ578L",
+    "source": "adsb.fi",
+    "longitude": 23.805043,
+    "latitude": 55.850601,
+    "baroAltitudeM": 10980.419648626572,
+    "velocityMs": 240.55428316264064,
+    "trueTrackDeg": 195.76,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "EETN",
+        "name": "Lennart Meri Tallinn Airport",
+        "municipality": "Tallinn",
+        "latitude": 59.4133,
+        "longitude": 24.8328
+      },
+      "destination": {
+        "icao": "EPWA",
+        "name": "Warsaw Chopin Airport",
+        "municipality": "Warsaw",
+        "latitude": 52.1657,
+        "longitude": 20.9671
+      }
+    }
+  },
+  {
+    "icao24": "407d5c",
+    "callsign": "WUK3385",
+    "source": "adsb.fi",
+    "longitude": 24.369007,
+    "latitude": 54.826386,
+    "baroAltitudeM": 1592.5799490374416,
+    "velocityMs": 125.67880961640957,
+    "trueTrackDeg": 56.18,
+    "verticalRateMs": -5.852159812730886,
+    "route": {
+      "origin": {
+        "icao": "EGGW",
+        "name": "London Luton Airport",
+        "municipality": "London",
+        "latitude": 51.8747,
+        "longitude": -0.36833
+      },
+      "destination": {
+        "icao": "EYKA",
+        "name": "Kaunas International Airport",
+        "municipality": "Kaunas",
+        "latitude": 54.9639,
+        "longitude": 24.0848
+      }
+    }
+  },
+  {
+    "icao24": "04008d",
+    "callsign": "ETH3605",
+    "source": "adsb.fi",
+    "longitude": 24.734469,
+    "latitude": 55.971466,
+    "baroAltitudeM": 10363.19966837761,
+    "velocityMs": 221.21116715127346,
+    "trueTrackDeg": 249.96,
+    "verticalRateMs": 0.4876799843942405,
+    "route": {
+      "origin": {
+        "icao": "EBLG",
+        "name": "Liège Airport",
+        "municipality": "Liège",
+        "latitude": 50.6374,
+        "longitude": 5.44322
+      },
+      "destination": {
+        "icao": "ZHCC",
+        "name": "Zhengzhou Xinzheng International Airport",
+        "municipality": "Zhengzhou",
+        "latitude": 34.5197,
+        "longitude": 113.841
+      }
+    }
+  },
+  {
+    "icao24": "4baa65",
+    "callsign": "THY7QV",
+    "source": "adsb.fi",
+    "longitude": 24.98913,
+    "latitude": 54.445404,
+    "baroAltitudeM": 1333.4999573280013,
+    "velocityMs": 108.1362496167388,
+    "trueTrackDeg": 81.79,
+    "verticalRateMs": -6.177279802327046,
+    "route": {
+      "origin": {
+        "icao": "LMML",
+        "name": "Malta International Airport",
+        "municipality": "Valletta",
+        "latitude": 35.8575,
+        "longitude": 14.4775
+      },
+      "destination": {
+        "icao": "LTFM",
+        "name": "İstanbul Airport",
+        "municipality": "Arnavutköy, Istanbul",
+        "latitude": 41.2613,
+        "longitude": 28.74195
+      }
+    }
+  },
+  {
+    "icao24": "4601fd",
+    "callsign": "FIN2XM",
+    "source": "adsb.fi",
+    "longitude": 25.21587,
+    "latitude": 55.132933,
+    "baroAltitudeM": 4404.359859060484,
+    "velocityMs": 83.70013231514463,
+    "trueTrackDeg": 346.13,
+    "verticalRateMs": 4.226559864750084,
+    "route": {
+      "origin": {
+        "icao": "EYVI",
+        "name": "Vilnius International Airport",
+        "municipality": "Vilnius",
+        "latitude": 54.6341,
+        "longitude": 25.2858
+      },
+      "destination": {
+        "icao": "EFHK",
+        "name": "Helsinki Vantaa Airport",
+        "municipality": "Helsinki",
+        "latitude": 60.3172,
+        "longitude": 24.9633
+      }
+    }
+  },
+  {
+    "icao24": "4cafd6",
+    "callsign": "SAS744",
+    "source": "adsb.fi",
+    "longitude": 25.268312,
+    "latitude": 54.609055,
+    "baroAltitudeM": 259.07999170944026,
+    "velocityMs": 77.11524175808347,
+    "trueTrackDeg": 21.94,
+    "verticalRateMs": null,
+    "route": {
+      "origin": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
       },
       "destination": {
         "icao": "EYVI",
@@ -1605,15 +2715,15 @@
     }
   },
   {
-    "icao24": "478e27",
-    "callsign": "WIF4ZE",
+    "icao24": "4aca6e",
+    "callsign": "SAS4154",
     "source": "adsb.fi",
-    "longitude": 9.766744,
-    "latitude": 62.997437,
-    "baroAltitudeM": 3718.5598810060837,
-    "velocityMs": 167.50315354524335,
-    "trueTrackDeg": 42.26,
-    "verticalRateMs": -7.477759760711687,
+    "longitude": 10.543469,
+    "latitude": 63.450281,
+    "baroAltitudeM": 1028.699967081601,
+    "velocityMs": 104.53513759334597,
+    "trueTrackDeg": 31.11,
+    "verticalRateMs": -5.2019198335385655,
     "route": {
       "origin": {
         "icao": "ENBR",
@@ -1632,22 +2742,142 @@
     }
   },
   {
-    "icao24": "4792a6",
-    "callsign": "NOZ8GM",
+    "icao24": "4aca6f",
+    "callsign": "SAS64K",
     "source": "adsb.fi",
-    "longitude": 10.628866,
-    "latitude": 61.71756,
-    "baroAltitudeM": 8846.81971690177,
-    "velocityMs": 173.9337107298734,
-    "trueTrackDeg": 181.69,
-    "verticalRateMs": -9.42847969828865,
+    "longitude": 11.391555,
+    "latitude": 62.276653,
+    "baroAltitudeM": 7543.799758598408,
+    "velocityMs": 211.07660902829653,
+    "trueTrackDeg": 355.53,
+    "verticalRateMs": -10.403839667077131,
     "route": {
       "origin": {
+        "icao": "LFPG",
+        "name": "Charles de Gaulle International Airport",
+        "municipality": "Paris",
+        "latitude": 49.0128,
+        "longitude": 2.55
+      },
+      "destination": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      }
+    }
+  },
+  {
+    "icao24": "478e27",
+    "callsign": "WIF4ZE",
+    "source": "adsb.fi",
+    "longitude": 11.647046,
+    "latitude": 64.06114,
+    "baroAltitudeM": 7307.579766157448,
+    "velocityMs": 204.1316072688961,
+    "trueTrackDeg": 14.6,
+    "verticalRateMs": 9.75359968788481,
+    "route": {
+      "origin": {
+        "icao": "ENBR",
+        "name": "Bergen Airport, Flesland",
+        "municipality": "Bergen",
+        "latitude": 60.2934,
+        "longitude": 5.21814
+      },
+      "destination": {
         "icao": "ENVA",
         "name": "Trondheim Airport, Værnes",
         "municipality": "Trondheim",
         "latitude": 63.4578,
         "longitude": 10.924
+      }
+    }
+  },
+  {
+    "icao24": "40820f",
+    "callsign": "EXS17HM",
+    "source": "adsb.fi",
+    "longitude": 12.13778,
+    "latitude": 62.466353,
+    "baroAltitudeM": 11285.219638872972,
+    "velocityMs": 273.5816248629005,
+    "trueTrackDeg": 44.7,
+    "verticalRateMs": 0,
+    "route": null
+  },
+  {
+    "icao24": "40832c",
+    "callsign": "TOM2FT",
+    "source": "adsb.fi",
+    "longitude": 12.16852,
+    "latitude": 63.194011,
+    "baroAltitudeM": 10667.99965862401,
+    "velocityMs": 270.13484621193885,
+    "trueTrackDeg": 41.22,
+    "verticalRateMs": 0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "LGKO",
+        "name": "Kos Airport",
+        "municipality": "Kos Island",
+        "latitude": 36.7933,
+        "longitude": 27.0917
+      },
+      "destination": {
+        "icao": "EGCC",
+        "name": "Manchester Airport",
+        "municipality": "Manchester",
+        "latitude": 53.34938,
+        "longitude": -2.27952
+      }
+    }
+  },
+  {
+    "icao24": "4780c7",
+    "callsign": "SAS61G",
+    "source": "adsb.fi",
+    "longitude": 12.309082,
+    "latitude": 64.482422,
+    "baroAltitudeM": 11894.819619365771,
+    "velocityMs": 240.60572762011768,
+    "trueTrackDeg": 11.09,
+    "verticalRateMs": 0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
+      },
+      "destination": {
+        "icao": "ENBO",
+        "name": "Bodø Airport",
+        "municipality": "Bodø",
+        "latitude": 67.2692,
+        "longitude": 14.3653
+      }
+    }
+  },
+  {
+    "icao24": "4787a0",
+    "callsign": "NOZ329",
+    "source": "adsb.fi",
+    "longitude": 12.342371,
+    "latitude": 64.002065,
+    "baroAltitudeM": 10972.799648870412,
+    "velocityMs": 206.24083002545473,
+    "trueTrackDeg": 200.29,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
       },
       "destination": {
         "icao": "ENGM",
@@ -1662,11 +2892,11 @@
     "icao24": "4780a1",
     "callsign": "WIF66L",
     "source": "adsb.fi",
-    "longitude": 11.326376,
-    "latitude": 63.964874,
-    "baroAltitudeM": 5151.119835164165,
-    "velocityMs": 126.14180973370291,
-    "trueTrackDeg": 11.77,
+    "longitude": 12.45778,
+    "latitude": 65.997387,
+    "baroAltitudeM": 990.599968300801,
+    "velocityMs": 92.54857900119558,
+    "trueTrackDeg": 28.56,
     "verticalRateMs": null,
     "route": {
       "origin": {
@@ -1686,29 +2916,110 @@
     }
   },
   {
-    "icao24": "478092",
-    "callsign": "WIF5P",
+    "icao24": "47a039",
+    "callsign": "NOZ7TE",
     "source": "adsb.fi",
-    "longitude": 11.395041,
-    "latitude": 63.654465,
-    "baroAltitudeM": 3368.0398922227237,
-    "velocityMs": 110.70847249059081,
-    "trueTrackDeg": 30.74,
-    "verticalRateMs": null,
+    "longitude": 12.505737,
+    "latitude": 64.223607,
+    "baroAltitudeM": 11887.199619609612,
+    "velocityMs": 249.2998409337375,
+    "trueTrackDeg": 19.78,
+    "verticalRateMs": -0.32511998959616034,
     "route": {
       "origin": {
-        "icao": "ENVA",
-        "name": "Trondheim Airport, Værnes",
-        "municipality": "Trondheim",
-        "latitude": 63.4578,
-        "longitude": 10.924
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
       },
       "destination": {
-        "icao": "ENRA",
-        "name": "Mo i Rana Airport, Røssvoll",
-        "municipality": "Mo i Rana",
-        "latitude": 66.3639,
-        "longitude": 14.3014
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
+      }
+    }
+  },
+  {
+    "icao24": "39a1e4",
+    "callsign": "PEA301",
+    "source": "adsb.fi",
+    "longitude": 12.710742,
+    "latitude": 64.469009,
+    "baroAltitudeM": 13715.999561088014,
+    "velocityMs": 234.32950380791874,
+    "trueTrackDeg": 20.03,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "LFSB",
+        "name": "EuroAirport Basel-Mulhouse-Freiburg Airport",
+        "municipality": "Bâle/Mulhouse",
+        "latitude": 47.59,
+        "longitude": 7.52917
+      },
+      "destination": {
+        "icao": "LFLB",
+        "name": "Chambéry-Savoie Airport",
+        "municipality": "Chambéry/Aix-les-Bains",
+        "latitude": 45.6381,
+        "longitude": 5.88023
+      }
+    }
+  },
+  {
+    "icao24": "40665f",
+    "callsign": "TOM4HE",
+    "source": "adsb.fi",
+    "longitude": 12.860266,
+    "latitude": 64.185201,
+    "baroAltitudeM": 10667.99965862401,
+    "velocityMs": 265.4534005815282,
+    "trueTrackDeg": 48.93,
+    "verticalRateMs": -0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "EGKK",
+        "name": "London Gatwick Airport",
+        "municipality": "London",
+        "latitude": 51.1481,
+        "longitude": -0.19028
+      },
+      "destination": {
+        "icao": "LOWS",
+        "name": "Salzburg Airport",
+        "municipality": "Salzburg",
+        "latitude": 47.7933,
+        "longitude": 13.0043
+      }
+    }
+  },
+  {
+    "icao24": "4785c0",
+    "callsign": "WIF7W",
+    "source": "adsb.fi",
+    "longitude": 13.226225,
+    "latitude": 66.348996,
+    "baroAltitudeM": 7627.619755916168,
+    "velocityMs": 174.65393313455195,
+    "trueTrackDeg": 33.83,
+    "verticalRateMs": 0.32511998959616034,
+    "route": {
+      "origin": {
+        "icao": "ENBR",
+        "name": "Bergen Airport, Flesland",
+        "municipality": "Bergen",
+        "latitude": 60.2934,
+        "longitude": 5.21814
+      },
+      "destination": {
+        "icao": "ENTC",
+        "name": "Tromsø Airport, Langnes",
+        "municipality": "Tromsø",
+        "latitude": 69.6833,
+        "longitude": 18.9189
       }
     }
   },
@@ -1716,11 +3027,11 @@
     "icao24": "4780ba",
     "callsign": "WIF38X",
     "source": "adsb.fi",
-    "longitude": 11.456433,
-    "latitude": 64.129525,
-    "baroAltitudeM": 7018.019775423367,
-    "velocityMs": 136.5850346015421,
-    "trueTrackDeg": 7.79,
+    "longitude": 13.316863,
+    "latitude": 66.724457,
+    "baroAltitudeM": 4960.619841260165,
+    "velocityMs": 135.65903436695538,
+    "trueTrackDeg": 23.94,
     "verticalRateMs": null,
     "route": {
       "origin": {
@@ -1743,11 +3054,11 @@
     "icao24": "478090",
     "callsign": "WIF7VG",
     "source": "adsb.fi",
-    "longitude": 11.537073,
-    "latitude": 63.807383,
-    "baroAltitudeM": 4701.539849550725,
-    "velocityMs": 125.42158732902436,
-    "trueTrackDeg": 24.99,
+    "longitude": 13.350677,
+    "latitude": 65.749924,
+    "baroAltitudeM": 2133.599931724802,
+    "velocityMs": 92.75435683110373,
+    "trueTrackDeg": 25.29,
     "verticalRateMs": null,
     "route": {
       "origin": {
@@ -1767,69 +3078,15 @@
     }
   },
   {
-    "icao24": "47808f",
-    "callsign": "WIF8VD",
+    "icao24": "4ac9f9",
+    "callsign": "SAS4082",
     "source": "adsb.fi",
-    "longitude": 12.507411,
-    "latitude": 67.612936,
-    "baroAltitudeM": 1859.2799405030419,
-    "velocityMs": 109.88536117095816,
-    "trueTrackDeg": 290.56,
-    "verticalRateMs": null,
-    "route": {
-      "origin": {
-        "icao": "ENLK",
-        "name": "Leknes Airport",
-        "municipality": "Leknes",
-        "latitude": 68.1525,
-        "longitude": 13.6094
-      },
-      "destination": {
-        "icao": "ENBO",
-        "name": "Bodø Airport",
-        "municipality": "Bodø",
-        "latitude": 67.2692,
-        "longitude": 14.3653
-      }
-    }
-  },
-  {
-    "icao24": "4791ac",
-    "callsign": "NOZ1322",
-    "source": "adsb.fi",
-    "longitude": 13.197784,
-    "latitude": 65.964661,
-    "baroAltitudeM": 11582.399629363212,
-    "velocityMs": 218.6903887348985,
-    "trueTrackDeg": 208.68,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "ENTC",
-        "name": "Tromsø Airport, Langnes",
-        "municipality": "Tromsø",
-        "latitude": 69.6833,
-        "longitude": 18.9189
-      },
-      "destination": {
-        "icao": "EGKK",
-        "name": "London Gatwick Airport",
-        "municipality": "London",
-        "latitude": 51.1481,
-        "longitude": -0.19028
-      }
-    }
-  },
-  {
-    "icao24": "4acb23",
-    "callsign": "NOZ932",
-    "source": "opensky",
-    "longitude": 12.4502,
-    "latitude": 56.737,
-    "baroAltitudeM": 6416.04,
-    "velocityMs": 165.84,
-    "trueTrackDeg": 173.05,
-    "verticalRateMs": -8.13,
+    "longitude": 13.406506,
+    "latitude": 65.206192,
+    "baroAltitudeM": 11879.579619853452,
+    "velocityMs": 244.2068396435105,
+    "trueTrackDeg": 21.38,
+    "verticalRateMs": 0.32511998959616034,
     "route": {
       "origin": {
         "icao": "ENGM",
@@ -1839,24 +3096,51 @@
         "longitude": 11.1004
       },
       "destination": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
+        "icao": "ENEV",
+        "name": "Harstad/Narvik Airport, Evenes",
+        "municipality": "Evenes",
+        "latitude": 68.4913,
+        "longitude": 16.6781
       }
     }
   },
   {
-    "icao24": "4ac9e9",
-    "callsign": "SAS46M",
+    "icao24": "478092",
+    "callsign": "WIF5P",
+    "source": "adsb.fi",
+    "longitude": 13.536709,
+    "latitude": 66.579666,
+    "baroAltitudeM": 3962.399873203204,
+    "velocityMs": 120.3800304962744,
+    "trueTrackDeg": 359.27,
+    "verticalRateMs": null,
+    "route": {
+      "origin": {
+        "icao": "ENVA",
+        "name": "Trondheim Airport, Værnes",
+        "municipality": "Trondheim",
+        "latitude": 63.4578,
+        "longitude": 10.924
+      },
+      "destination": {
+        "icao": "ENRA",
+        "name": "Mo i Rana Airport, Røssvoll",
+        "municipality": "Mo i Rana",
+        "latitude": 66.3639,
+        "longitude": 14.3014
+      }
+    }
+  },
+  {
+    "icao24": "4acb23",
+    "callsign": "NOZ933",
     "source": "opensky",
-    "longitude": 12.569,
-    "latitude": 55.5344,
-    "baroAltitudeM": 1440.18,
-    "velocityMs": 126.73,
-    "trueTrackDeg": 147.6,
-    "verticalRateMs": 20.16,
+    "longitude": 12.518,
+    "latitude": 55.5631,
+    "baroAltitudeM": 762,
+    "velocityMs": 113.21,
+    "trueTrackDeg": 291.32,
+    "verticalRateMs": 12.35,
     "route": {
       "origin": {
         "icao": "EKCH",
@@ -1866,58 +3150,58 @@
         "longitude": 12.656
       },
       "destination": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
+        "icao": "ENGM",
+        "name": "Oslo Airport, Gardermoen",
+        "municipality": "Oslo",
+        "latitude": 60.1939,
+        "longitude": 11.1004
       }
     }
   },
   {
-    "icao24": "4ac9ee",
-    "callsign": "SAS1693",
+    "icao24": "500254",
+    "callsign": "T7LASER",
     "source": "opensky",
-    "longitude": 12.6695,
-    "latitude": 55.4473,
-    "baroAltitudeM": 2659.38,
-    "velocityMs": 145.51,
-    "trueTrackDeg": 142.04,
-    "verticalRateMs": 20.16,
+    "longitude": 13.4173,
+    "latitude": 55.5505,
+    "baroAltitudeM": 13106.4,
+    "velocityMs": 245.63,
+    "trueTrackDeg": 37.85,
+    "verticalRateMs": 0,
     "route": {
       "origin": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
-      },
-      "destination": {
         "icao": "LOWW",
         "name": "Vienna International Airport",
         "municipality": "Vienna",
         "latitude": 48.1103,
         "longitude": 16.5697
+      },
+      "destination": {
+        "icao": "EDDH",
+        "name": "Hamburg Helmut Schmidt Airport",
+        "municipality": "Hamburg",
+        "latitude": 53.6304,
+        "longitude": 9.98823
       }
     }
   },
   {
-    "icao24": "4ac9fa",
-    "callsign": "SAS52L",
+    "icao24": "458d9a",
+    "callsign": "MMD113",
     "source": "opensky",
-    "longitude": 12.3398,
-    "latitude": 55.8741,
-    "baroAltitudeM": 5417.82,
-    "velocityMs": 179.13,
-    "trueTrackDeg": 350.08,
-    "verticalRateMs": 17.23,
+    "longitude": 12.7443,
+    "latitude": 55.6748,
+    "baroAltitudeM": 426.72,
+    "velocityMs": 67.03,
+    "trueTrackDeg": 221.89,
+    "verticalRateMs": -3.25,
     "route": {
       "origin": {
-        "icao": "LEPA",
-        "name": "Palma de Mallorca Airport",
-        "municipality": "Palma De Mallorca",
-        "latitude": 39.5517,
-        "longitude": 2.73881
+        "icao": "EKSB",
+        "name": "Sønderborg Airport",
+        "municipality": "Sønderborg",
+        "latitude": 54.9644,
+        "longitude": 9.79173
       },
       "destination": {
         "icao": "EKCH",
@@ -1929,61 +3213,22 @@
     }
   },
   {
-    "icao24": "461f9a",
-    "callsign": "FIN1DH",
+    "icao24": "484c24",
+    "callsign": "KLM1229",
     "source": "opensky",
-    "longitude": 19.8286,
-    "latitude": 57.4152,
-    "baroAltitudeM": 10538.46,
-    "velocityMs": 204.69,
-    "trueTrackDeg": 222.15,
-    "verticalRateMs": 0,
+    "longitude": 12.3149,
+    "latitude": 57.7014,
+    "baroAltitudeM": 381,
+    "velocityMs": 56.38,
+    "trueTrackDeg": 205.4,
+    "verticalRateMs": -3.25,
     "route": {
       "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
-      },
-      "destination": {
-        "icao": "EDDM",
-        "name": "Munich Airport",
-        "municipality": "Munich",
-        "latitude": 48.3538,
-        "longitude": 11.7861
-      }
-    }
-  },
-  {
-    "icao24": "6830ed",
-    "callsign": "BEC001",
-    "source": "opensky",
-    "longitude": 24.5697,
-    "latitude": 67.2811,
-    "baroAltitudeM": 10668,
-    "velocityMs": 284.39,
-    "trueTrackDeg": 104.99,
-    "verticalRateMs": 0,
-    "route": null
-  },
-  {
-    "icao24": "461f6d",
-    "callsign": "FIN9AK",
-    "source": "opensky",
-    "longitude": 14.0523,
-    "latitude": 55.2117,
-    "baroAltitudeM": 10972.8,
-    "velocityMs": 190.89,
-    "trueTrackDeg": 229.7,
-    "verticalRateMs": 0,
-    "route": {
-      "origin": {
-        "icao": "EFHK",
-        "name": "Helsinki Vantaa Airport",
-        "municipality": "Helsinki",
-        "latitude": 60.3172,
-        "longitude": 24.9633
+        "icao": "EHAM",
+        "name": "Amsterdam Airport Schiphol",
+        "municipality": "Amsterdam",
+        "latitude": 52.3086,
+        "longitude": 4.76389
       },
       "destination": {
         "icao": "LFPG",
@@ -1995,15 +3240,135 @@
     }
   },
   {
-    "icao24": "461f64",
-    "callsign": "FIN3WR",
+    "icao24": "4ab565",
+    "callsign": "SAS755",
     "source": "opensky",
-    "longitude": 12.8772,
-    "latitude": 55.7599,
-    "baroAltitudeM": 952.5,
-    "velocityMs": 105.58,
-    "trueTrackDeg": 222.63,
-    "verticalRateMs": -4.55,
+    "longitude": 15.7572,
+    "latitude": 55.0593,
+    "baroAltitudeM": 5181.6,
+    "velocityMs": 160.22,
+    "trueTrackDeg": 100.73,
+    "verticalRateMs": -0.33,
+    "route": {
+      "origin": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      },
+      "destination": {
+        "icao": "EPGD",
+        "name": "Gdańsk Lech Wałęsa Airport",
+        "municipality": "Gdańsk",
+        "latitude": 54.3776,
+        "longitude": 18.4662
+      }
+    }
+  },
+  {
+    "icao24": "502d5e",
+    "callsign": "BTI13G",
+    "source": "opensky",
+    "longitude": 14.579,
+    "latitude": 55.7203,
+    "baroAltitudeM": 7856.22,
+    "velocityMs": 230.38,
+    "trueTrackDeg": 74.72,
+    "verticalRateMs": 6.18,
+    "route": {
+      "origin": {
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
+      },
+      "destination": {
+        "icao": "EVRA",
+        "name": "Riga International Airport",
+        "municipality": "Riga",
+        "latitude": 56.9236,
+        "longitude": 23.9711
+      }
+    }
+  },
+  {
+    "icao24": "502d95",
+    "callsign": "BTI3G2",
+    "source": "opensky",
+    "longitude": 23.9735,
+    "latitude": 56.9376,
+    "baroAltitudeM": 22.86,
+    "velocityMs": 65.54,
+    "trueTrackDeg": 184.5,
+    "verticalRateMs": -3.25,
+    "route": {
+      "origin": {
+        "icao": "EYVI",
+        "name": "Vilnius International Airport",
+        "municipality": "Vilnius",
+        "latitude": 54.6341,
+        "longitude": 25.2858
+      },
+      "destination": {
+        "icao": "EVRA",
+        "name": "Riga International Airport",
+        "municipality": "Riga",
+        "latitude": 56.9236,
+        "longitude": 23.9711
+      }
+    }
+  },
+  {
+    "icao24": "440404",
+    "callsign": "OEETH",
+    "source": "opensky",
+    "longitude": 23.556,
+    "latitude": 55.751,
+    "baroAltitudeM": 4404.36,
+    "velocityMs": 117.14,
+    "trueTrackDeg": 191.66,
+    "verticalRateMs": 0.65,
+    "route": null
+  },
+  {
+    "icao24": "782189",
+    "callsign": "CKK203",
+    "source": "opensky",
+    "longitude": 14.0216,
+    "latitude": 55.8718,
+    "baroAltitudeM": 10363.2,
+    "velocityMs": 212.71,
+    "trueTrackDeg": 239.16,
+    "verticalRateMs": 0,
+    "route": {
+      "origin": {
+        "icao": "ZSPD",
+        "name": "Shanghai Pudong International Airport",
+        "municipality": "Shanghai (Pudong)",
+        "latitude": 31.1434,
+        "longitude": 121.805
+      },
+      "destination": {
+        "icao": "LFPG",
+        "name": "Charles de Gaulle International Airport",
+        "municipality": "Paris",
+        "latitude": 49.0128,
+        "longitude": 2.55
+      }
+    }
+  },
+  {
+    "icao24": "4601f4",
+    "callsign": "FIN3EJ",
+    "source": "opensky",
+    "longitude": 17.9618,
+    "latitude": 59.6573,
+    "baroAltitudeM": 167.64,
+    "velocityMs": 60.14,
+    "trueTrackDeg": 190.35,
+    "verticalRateMs": -3.58,
     "route": {
       "origin": {
         "icao": "EFHK",
@@ -2013,60 +3378,6 @@
         "longitude": 24.9633
       },
       "destination": {
-        "icao": "EKCH",
-        "name": "Copenhagen Kastrup Airport",
-        "municipality": "Copenhagen",
-        "latitude": 55.6179,
-        "longitude": 12.656
-      }
-    }
-  },
-  {
-    "icao24": "461f39",
-    "callsign": "FIN1TC",
-    "source": "opensky",
-    "longitude": 17.9621,
-    "latitude": 59.6576,
-    "baroAltitudeM": null,
-    "velocityMs": 59.63,
-    "trueTrackDeg": 190.44,
-    "verticalRateMs": -3.25,
-    "route": {
-      "origin": {
-        "icao": "ESSA",
-        "name": "Stockholm-Arlanda Airport",
-        "municipality": "Stockholm",
-        "latitude": 59.6519,
-        "longitude": 17.9186
-      },
-      "destination": {
-        "icao": "ENBR",
-        "name": "Bergen Airport, Flesland",
-        "municipality": "Bergen",
-        "latitude": 60.2934,
-        "longitude": 5.21814
-      }
-    }
-  },
-  {
-    "icao24": "4ab563",
-    "callsign": "SAS45H",
-    "source": "opensky",
-    "longitude": 17.9614,
-    "latitude": 59.6563,
-    "baroAltitudeM": 144.78,
-    "velocityMs": 58.72,
-    "trueTrackDeg": 191.11,
-    "verticalRateMs": -3.25,
-    "route": {
-      "origin": {
-        "icao": "ESSV",
-        "name": "Visby Airport",
-        "municipality": "Visby",
-        "latitude": 57.6628,
-        "longitude": 18.3462
-      },
-      "destination": {
         "icao": "ESSA",
         "name": "Stockholm-Arlanda Airport",
         "municipality": "Stockholm",
@@ -2076,137 +3387,137 @@
     }
   },
   {
-    "icao24": "502db3",
-    "callsign": "BTI761",
+    "icao24": "4bab30",
+    "callsign": "THY9DN",
     "source": "opensky",
-    "longitude": 23.4799,
-    "latitude": 55.5388,
-    "baroAltitudeM": 10972.8,
-    "velocityMs": 1634.59,
-    "trueTrackDeg": 235.93,
-    "verticalRateMs": 0,
+    "longitude": 13.4259,
+    "latitude": 55.434,
+    "baroAltitudeM": 2461.26,
+    "velocityMs": 146.01,
+    "trueTrackDeg": 285.11,
+    "verticalRateMs": -5.53,
     "route": {
       "origin": {
-        "icao": "EVRA",
-        "name": "Riga International Airport",
-        "municipality": "Riga",
-        "latitude": 56.9236,
-        "longitude": 23.9711
+        "icao": "LTDA",
+        "name": "Hatay Airport",
+        "municipality": "Antakya",
+        "latitude": 36.36278,
+        "longitude": 36.28222
       },
       "destination": {
-        "icao": "GCTS",
-        "name": "Tenerife Sur Airport",
-        "municipality": "Tenerife",
-        "latitude": 28.0445,
-        "longitude": -16.5725
+        "icao": "LTFM",
+        "name": "İstanbul Airport",
+        "municipality": "Arnavutköy, Istanbul",
+        "latitude": 41.2613,
+        "longitude": 28.74195
       }
     }
   },
   {
-    "icao24": "4cafd6",
-    "callsign": "SAS744",
+    "icao24": "7810b8",
+    "callsign": "CCA865",
     "source": "opensky",
-    "longitude": 12.9548,
-    "latitude": 55.5243,
-    "baroAltitudeM": 3268.98,
-    "velocityMs": 174.4,
-    "trueTrackDeg": 74.08,
-    "verticalRateMs": 1.95,
+    "longitude": 13.9975,
+    "latitude": 55.5129,
+    "baroAltitudeM": 11574.78,
+    "velocityMs": 203.61,
+    "trueTrackDeg": 236.23,
+    "verticalRateMs": -0.33,
     "route": {
       "origin": {
+        "icao": "LEMD",
+        "name": "Adolfo Suárez Madrid–Barajas Airport",
+        "municipality": "Madrid",
+        "latitude": 40.47193,
+        "longitude": -3.56264
+      },
+      "destination": {
+        "icao": "MUHA",
+        "name": "José Martí International Airport",
+        "municipality": "Havana",
+        "latitude": 22.9892,
+        "longitude": -82.4091
+      }
+    }
+  },
+  {
+    "icao24": "47ba78",
+    "callsign": "SAS91A",
+    "source": "opensky",
+    "longitude": 12.7111,
+    "latitude": 55.9189,
+    "baroAltitudeM": 2255.52,
+    "velocityMs": 128.9,
+    "trueTrackDeg": 137.59,
+    "verticalRateMs": -10.08,
+    "route": {
+      "origin": {
+        "icao": "ESSA",
+        "name": "Stockholm-Arlanda Airport",
+        "municipality": "Stockholm",
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "destination": {
         "icao": "EKCH",
         "name": "Copenhagen Kastrup Airport",
         "municipality": "Copenhagen",
         "latitude": 55.6179,
         "longitude": 12.656
-      },
-      "destination": {
-        "icao": "EYVI",
-        "name": "Vilnius International Airport",
-        "municipality": "Vilnius",
-        "latitude": 54.6341,
-        "longitude": 25.2858
       }
     }
   },
   {
-    "icao24": "4cae48",
-    "callsign": "RYR1HF",
+    "icao24": "4083c0",
+    "callsign": "EZY48FN",
     "source": "opensky",
-    "longitude": 17.7949,
-    "latitude": 55.0026,
-    "baroAltitudeM": 7353.3,
-    "velocityMs": 190.48,
-    "trueTrackDeg": 330.73,
-    "verticalRateMs": 11.05,
+    "longitude": 12.8182,
+    "latitude": 55.7545,
+    "baroAltitudeM": 960.12,
+    "velocityMs": 94.55,
+    "trueTrackDeg": 174.69,
+    "verticalRateMs": -6.18,
     "route": {
       "origin": {
-        "icao": "EGSS",
-        "name": "London Stansted Airport",
+        "icao": "EGKK",
+        "name": "London Gatwick Airport",
         "municipality": "London",
-        "latitude": 51.885,
-        "longitude": 0.235
+        "latitude": 51.1481,
+        "longitude": -0.19028
       },
       "destination": {
-        "icao": "EPBY",
-        "name": "Bydgoszcz Ignacy Jan Paderewski Airport",
-        "municipality": "Bydgoszcz",
-        "latitude": 53.0968,
-        "longitude": 17.9777
-      }
-    }
-  },
-  {
-    "icao24": "4cad92",
-    "callsign": "SAS2551",
-    "source": "opensky",
-    "longitude": 12.603,
-    "latitude": 55.5919,
-    "baroAltitudeM": 396.24,
-    "velocityMs": 71.82,
-    "trueTrackDeg": 221.22,
-    "verticalRateMs": 9.1,
-    "route": {
-      "origin": {
         "icao": "EKCH",
         "name": "Copenhagen Kastrup Airport",
         "municipality": "Copenhagen",
         "latitude": 55.6179,
         "longitude": 12.656
-      },
-      "destination": {
-        "icao": "EHAM",
-        "name": "Amsterdam Airport Schiphol",
-        "municipality": "Amsterdam",
-        "latitude": 52.3086,
-        "longitude": 4.76389
       }
     }
   },
   {
-    "icao24": "3c66aa",
-    "callsign": "DLH7EP",
+    "icao24": "4cad88",
+    "callsign": "SAS500",
     "source": "opensky",
-    "longitude": 12.641,
-    "latitude": 55.6273,
-    "baroAltitudeM": 9753.6,
-    "velocityMs": 0,
-    "trueTrackDeg": 33.75,
-    "verticalRateMs": null,
+    "longitude": 12.6701,
+    "latitude": 55.627,
+    "baroAltitudeM": 22.86,
+    "velocityMs": 60.49,
+    "trueTrackDeg": 221.55,
+    "verticalRateMs": -3.25,
     "route": {
       "origin": {
-        "icao": "EDDM",
-        "name": "Flughafen München-Riem",
-        "municipality": "Munich",
-        "latitude": 48.1378,
-        "longitude": 11.6903
+        "icao": "EGLL",
+        "name": "London Heathrow Airport",
+        "municipality": "London",
+        "latitude": 51.4706,
+        "longitude": -0.46194
       },
       "destination": {
-        "icao": "EDDC",
-        "name": "Dresden Airport",
-        "municipality": "Dresden",
-        "latitude": 51.1328,
-        "longitude": 13.7672
+        "icao": "EKCH",
+        "name": "Copenhagen Kastrup Airport",
+        "municipality": "Copenhagen",
+        "latitude": 55.6179,
+        "longitude": 12.656
       }
     }
   }

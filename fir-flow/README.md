@@ -249,16 +249,31 @@ The app does not fetch live data while it runs. Real data was fetched **once**
 and saved in `data/snapshot/`. When the database is set up, the data is loaded
 and the times are shifted so that the snapshot moment is "now".
 
-- **Fetched:** 16 December 2026 at 07:19 UTC (see `data/snapshot/meta.json`).
+- **Fetched:** 16 December 2026 at 08:20 UTC (see `data/snapshot/meta.json`).
   The date is also shown in the top bar of the app.
+- **Contents:** 141 airborne aircraft, 122 of them with a known route, and 20 METAR reports.
+  After setup there are 14 aircraft in Finnish airspace and 7 incoming aircraft.
 - **Aircraft positions:** [adsb.fi](https://adsb.fi) open data and [OpenSky Network](https://opensky-network.org)
 - **Routes (origin and destination):** [adsbdb](https://www.adsbdb.com)
 - **Weather (METAR):** [NOAA Aviation Weather Center](https://aviationweather.gov)
 - **Map outlines:** [Natural Earth](https://www.naturalearthdata.com) (public domain)
 
-The snapshot was taken on a winter morning, so there is not much traffic.
-To get a new snapshot (for example on a weekday afternoon), run
-`npm run snapshot:fetch` and then reset the demo data.
+To get a new snapshot, run these in the `fir-flow` folder. You need Node.js and
+`npm install` for the first command. Traffic is busiest on weekday afternoons.
+
+```bash
+npm run snapshot:fetch
+```
+
+```bash
+docker compose up --build
+```
+
+```bash
+docker compose run --rm setup npm run db:reset
+```
+
+Commit the files in `data/snapshot/` if others should get the same data.
 
 The aircraft move with a simple simulation (dead reckoning). The FIR boundary and the
 entry points (LAKUT, VEKIN, …) are simplified positions for the demo, not official data.
